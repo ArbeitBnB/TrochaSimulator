@@ -1,0 +1,2091 @@
+{
+ "fence": {
+  "file": "fence.glb",
+  "objects": {
+   "post_a": {
+    "tris": 396,
+    "min": [
+     -0.08,
+     -0.307,
+     -0.101
+    ],
+    "max": [
+     0.14,
+     1.47,
+     0.1
+    ],
+    "collide": {
+     "type": "cyl",
+     "r": 0.09,
+     "h": 1.4
+    }
+   },
+   "post_b": {
+    "tris": 204,
+    "min": [
+     -0.169,
+     -0.303,
+     -0.078
+    ],
+    "max": [
+     0.075,
+     1.368,
+     0.065
+    ],
+    "collide": {
+     "type": "cyl",
+     "r": 0.09,
+     "h": 1.4
+    }
+   },
+   "post_c": {
+    "tris": 204,
+    "min": [
+     -0.096,
+     -0.304,
+     -0.094
+    ],
+    "max": [
+     0.119,
+     1.549,
+     0.207
+    ],
+    "collide": {
+     "type": "cyl",
+     "r": 0.09,
+     "h": 1.4
+    }
+   },
+   "post_d": {
+    "tris": 396,
+    "min": [
+     -0.114,
+     -0.309,
+     -0.108
+    ],
+    "max": [
+     0.083,
+     1.414,
+     0.126
+    ],
+    "collide": {
+     "type": "cyl",
+     "r": 0.09,
+     "h": 1.4
+    }
+   },
+   "post_e": {
+    "tris": 160,
+    "min": [
+     -0.062,
+     -0.3,
+     -0.062
+    ],
+    "max": [
+     0.064,
+     1.503,
+     0.062
+    ],
+    "collide": {
+     "type": "cyl",
+     "r": 0.09,
+     "h": 1.4
+    }
+   },
+   "wire_span": {
+    "tris": 512,
+    "min": [
+     -0.034,
+     0.297,
+     -0.0
+    ],
+    "max": [
+     0.035,
+     1.233,
+     2.5
+    ],
+    "length": 2.5,
+    "note": "from post at z=0 to post at z=2.5; scale along Z for other spacings; swap to wire_span_LOD1 beyond 25 m",
+    "collide": null
+   },
+   "wire_span_LOD1": {
+    "tris": 72,
+    "min": [
+     -0.019,
+     0.312,
+     -0.0
+    ],
+    "max": [
+     0.022,
+     1.221,
+     2.5
+    ],
+    "length": 2.5,
+    "note": "cheap version without barbs",
+    "collide": null
+   },
+   "gate": {
+    "tris": 1484,
+    "min": [
+     -0.132,
+     -0.406,
+     -0.253
+    ],
+    "max": [
+     0.169,
+     1.802,
+     3.253
+    ],
+    "collide": {
+     "type": "box",
+     "min": [
+      -0.12,
+      0,
+      -0.1
+     ],
+     "max": [
+      0.16,
+      1.5,
+      3.15
+     ]
+    },
+    "note": "runs from z=0 to z=3 (posts at both ends)"
+   },
+   "gate_steel": {
+    "tris": 466,
+    "min": [
+     -0.057,
+     -0.3,
+     -0.045
+    ],
+    "max": [
+     0.066,
+     1.575,
+     3.166
+    ],
+    "collide": {
+     "type": "box",
+     "min": [
+      -0.12,
+      0,
+      -0.1
+     ],
+     "max": [
+      0.16,
+      1.5,
+      3.15
+     ]
+    },
+    "note": "runs from z=0 to z=3 (posts at both ends)"
+   }
+  },
+  "materials": {
+   "fence": {
+    "rough": 0.88,
+    "metal": 0
+   }
+  }
+ },
+ "roadposts": {
+  "file": "roadposts.glb",
+  "objects": {
+   "delineator_a": {
+    "tris": 192,
+    "min": [
+     -0.055,
+     -0.2,
+     -0.056
+    ],
+    "max": [
+     0.055,
+     1.081,
+     0.021
+    ],
+    "note": "flexible plastic post, white reflector to +Z, amber to -Z",
+    "collide": {
+     "type": "cyl",
+     "r": 0.07,
+     "h": 1.2
+    }
+   },
+   "delineator_b": {
+    "tris": 126,
+    "min": [
+     -0.135,
+     -0.307,
+     -0.093
+    ],
+    "max": [
+     0.088,
+     1.023,
+     0.151
+    ],
+    "note": "old concrete bollard with black bands",
+    "collide": {
+     "type": "cyl",
+     "r": 0.07,
+     "h": 1.2
+    }
+   },
+   "pr_post": {
+    "tris": 112,
+    "min": [
+     -0.188,
+     -0.361,
+     -0.154
+    ],
+    "max": [
+     0.213,
+     1.05,
+     0.16
+    ],
+    "note": "kilometre post reading PR 45",
+    "collide": {
+     "type": "cyl",
+     "r": 0.07,
+     "h": 1.2
+    }
+   },
+   "chevron": {
+    "tris": 352,
+    "min": [
+     -0.191,
+     -0.451,
+     -0.126
+    ],
+    "max": [
+     0.278,
+     1.556,
+     0.156
+    ],
+    "note": "points to the right as seen by the driver (+X in its own frame is right of the viewer at +Z); turn it upside down (180 deg about Z) for the left",
+    "collide": {
+     "type": "cyl",
+     "r": 0.07,
+     "h": 1.2
+    }
+   },
+   "sign_curve": {
+    "tris": 444,
+    "min": [
+     -0.583,
+     -0.451,
+     -0.126
+    ],
+    "max": [
+     0.435,
+     2.627,
+     0.156
+    ],
+    "note": "curve to the right",
+    "collide": {
+     "type": "cyl",
+     "r": 0.07,
+     "h": 1.2
+    }
+   },
+   "sign_steep": {
+    "tris": 444,
+    "min": [
+     -0.398,
+     -0.45,
+     -0.142
+    ],
+    "max": [
+     0.62,
+     2.626,
+     0.16
+    ],
+    "note": "steep descent 10 %",
+    "collide": {
+     "type": "cyl",
+     "r": 0.07,
+     "h": 1.2
+    }
+   },
+   "sign_slide": {
+    "tris": 444,
+    "min": [
+     -0.473,
+     -0.451,
+     -0.165
+    ],
+    "max": [
+     0.547,
+     2.619,
+     0.241
+    ],
+    "note": "falling rocks",
+    "collide": {
+     "type": "cyl",
+     "r": 0.07,
+     "h": 1.2
+    }
+   },
+   "sign_noovertake": {
+    "tris": 496,
+    "min": [
+     -0.287,
+     -0.451,
+     -0.16
+    ],
+    "max": [
+     0.432,
+     2.449,
+     0.143
+    ],
+    "note": "",
+    "collide": {
+     "type": "cyl",
+     "r": 0.07,
+     "h": 1.2
+    }
+   },
+   "sign_40": {
+    "tris": 496,
+    "min": [
+     -0.504,
+     -0.451,
+     -0.151
+    ],
+    "max": [
+     0.214,
+     2.446,
+     0.168
+    ],
+    "note": "",
+    "collide": {
+     "type": "cyl",
+     "r": 0.07,
+     "h": 1.2
+    }
+   },
+   "sign_green": {
+    "tris": 616,
+    "min": [
+     -0.89,
+     -0.451,
+     -0.151
+    ],
+    "max": [
+     0.971,
+     2.72,
+     0.168
+    ],
+    "note": "Duitama 38 / Sogamoso 57",
+    "collide": {
+     "type": "cyl",
+     "r": 0.65,
+     "h": 1.2
+    }
+   },
+   "sign_wood": {
+    "tris": 252,
+    "min": [
+     -0.536,
+     -0.301,
+     -0.04
+    ],
+    "max": [
+     0.446,
+     1.421,
+     0.132
+    ],
+    "note": "SE VENDE QUESO",
+    "collide": {
+     "type": "cyl",
+     "r": 0.4,
+     "h": 1.2
+    }
+   }
+  },
+  "materials": {
+   "roadposts": {
+    "rough": 0.75,
+    "metal": 0
+   },
+   "sign": {
+    "rough": 0.42,
+    "metal": 0,
+    "note": "retro-reflective sheeting"
+   },
+   "reflector": {
+    "rough": 0.22,
+    "metal": 0,
+    "note": "retro-reflective"
+   }
+  }
+ },
+ "guardrail": {
+  "file": "guardrail.glb",
+  "objects": {
+   "rail": {
+    "tris": 670,
+    "min": [
+     -0.249,
+     -0.404,
+     -0.0
+    ],
+    "max": [
+     0.088,
+     0.786,
+     3.8
+    ],
+    "length": 3.8,
+    "note": "repeats along +Z every 3.8 m (posts every 1.9 m); face looks to +X, towards the road; the lap joint sits at z=0..0.3",
+    "collide": {
+     "type": "box",
+     "min": [
+      -0.24,
+      0,
+      0
+     ],
+     "max": [
+      0.09,
+      0.78,
+      3.8
+     ]
+    }
+   },
+   "rail_bent": {
+    "tris": 1134,
+    "min": [
+     -0.651,
+     -0.461,
+     -0.0
+    ],
+    "max": [
+     0.127,
+     0.772,
+     3.8
+    ],
+    "length": 3.8,
+    "note": "crashed section, same ends as rail: drop it into a run in place of one rail",
+    "collide": {
+     "type": "box",
+     "min": [
+      -0.24,
+      0,
+      0
+     ],
+     "max": [
+      0.09,
+      0.78,
+      3.8
+     ]
+    }
+   },
+   "rail_end": {
+    "tris": 684,
+    "min": [
+     -0.577,
+     -0.412,
+     -0.0
+    ],
+    "max": [
+     0.084,
+     0.774,
+     3.5
+    ],
+    "length": 3.5,
+    "note": "goes where the last rail stops (its z=0); rail bends down and away from the road",
+    "collide": {
+     "type": "box",
+     "min": [
+      -0.24,
+      0,
+      0
+     ],
+     "max": [
+      0.09,
+      0.78,
+      3.5
+     ]
+    }
+   },
+   "rail_start": {
+    "tris": 510,
+    "min": [
+     -0.577,
+     -0.412,
+     -3.5
+    ],
+    "max": [
+     0.084,
+     0.774,
+     -0.0
+    ],
+    "length": 3.5,
+    "note": "mirror of rail_end: goes at the z=0 of the first rail and runs towards -Z",
+    "collide": {
+     "type": "box",
+     "min": [
+      -0.24,
+      0,
+      -3.5
+     ],
+     "max": [
+      0.09,
+      0.78,
+      0
+     ]
+    }
+   }
+  },
+  "materials": {
+   "galv": {
+    "rough": 0.55,
+    "metal": 0.45,
+    "double": true
+   },
+   "reflector": {
+    "rough": 0.25,
+    "metal": 0,
+    "note": "retro-reflective: give it a little emission in head-lamp light"
+   }
+  }
+ },
+ "poles": {
+  "file": "poles.glb",
+  "objects": {
+   "pole_concrete": {
+    "tris": 1472,
+    "min": [
+     -1.211,
+     -0.601,
+     -0.168
+    ],
+    "max": [
+     1.289,
+     10.0,
+     0.167
+    ],
+    "wires": [
+     [
+      -1.081,
+      9.868,
+      0.101
+     ],
+     [
+      0.339,
+      9.868,
+      0.101
+     ],
+     [
+      1.159,
+      9.868,
+      0.101
+     ],
+     [
+      0.227,
+      8.25,
+      -0.025
+     ]
+    ],
+    "note": "lines run along Z; wires[0..2] on the cross-arm, wires[3] low neutral; also present as child empties wire_0..wire_3 (three.js renames duplicates: read node.userData.name)",
+    "collide": {
+     "type": "cyl",
+     "r": 0.17,
+     "h": 4
+    }
+   },
+   "pole_wood": {
+    "tris": 1274,
+    "min": [
+     -0.583,
+     -0.612,
+     -1.719
+    ],
+    "max": [
+     2.32,
+     8.604,
+     0.419
+    ],
+    "wires": [
+     [
+      -0.453,
+      8.528,
+      0.364
+     ],
+     [
+      0.747,
+      8.528,
+      0.364
+     ],
+     [
+      1.387,
+      8.528,
+      0.364
+     ],
+     [
+      0.622,
+      7.2,
+      0.202
+     ]
+    ],
+    "note": "lines run along Z; wires[0..2] on the cross-arm, wires[3] low neutral; also present as child empties wire_0..wire_3 (three.js renames duplicates: read node.userData.name); the guy wire ends at [2.3, 0, -1.7]",
+    "collide": {
+     "type": "cyl",
+     "r": 0.17,
+     "h": 4
+    }
+   },
+   "pole_transformer": {
+    "tris": 3414,
+    "min": [
+     -1.308,
+     -0.601,
+     -0.36
+    ],
+    "max": [
+     1.192,
+     10.001,
+     0.335
+    ],
+    "wires": [
+     [
+      -1.178,
+      9.868,
+      0.091
+     ],
+     [
+      0.242,
+      9.868,
+      0.091
+     ],
+     [
+      1.062,
+      9.868,
+      0.091
+     ],
+     [
+      0.145,
+      8.25,
+      -0.033
+     ]
+    ],
+    "note": "lines run along Z; wires[0..2] on the cross-arm, wires[3] low neutral; also present as child empties wire_0..wire_3 (three.js renames duplicates: read node.userData.name)",
+    "collide": {
+     "type": "cyl",
+     "r": 0.17,
+     "h": 4
+    }
+   },
+   "pole_lamp": {
+    "tris": 1818,
+    "min": [
+     -1.231,
+     -0.601,
+     -0.17
+    ],
+    "max": [
+     2.304,
+     10.001,
+     0.253
+    ],
+    "wires": [
+     [
+      -1.101,
+      9.868,
+      0.198
+     ],
+     [
+      0.319,
+      9.868,
+      0.198
+     ],
+     [
+      1.139,
+      9.868,
+      0.198
+     ],
+     [
+      0.21,
+      8.25,
+      0.058
+     ]
+    ],
+    "note": "lines run along Z; wires[0..2] on the cross-arm, wires[3] low neutral; also present as child empties wire_0..wire_3 (three.js renames duplicates: read node.userData.name); lamp head hangs towards +X, light centre [1.98, 7.95, 0]",
+    "collide": {
+     "type": "cyl",
+     "r": 0.17,
+     "h": 4
+    }
+   }
+  },
+  "materials": {
+   "poles": {
+    "rough": 0.85,
+    "metal": 0
+   },
+   "glaze": {
+    "rough": 0.22,
+    "metal": 0,
+    "note": "porcelain"
+   },
+   "lamp_glass": {
+    "rough": 0.3,
+    "metal": 0,
+    "note": "emissive at night"
+   }
+  }
+ },
+ "houses": {
+  "file": "houses.glb",
+  "objects": {
+   "casa_adobe": {
+    "tris": 7994,
+    "min": [
+     -5.333,
+     -1.1,
+     -3.371
+    ],
+    "max": [
+     5.333,
+     4.55,
+     4.7
+    ],
+    "note": "white-washed adobe farmhouse, green dado, clay tiles, porch to +Z",
+    "lod1": "casa_adobe_LOD1",
+    "lod1_from": 70,
+    "footing": 1.1,
+    "collide": {
+     "type": "box",
+     "min": [
+      -4.9,
+      0,
+      -2.9
+     ],
+     "max": [
+      4.9,
+      4,
+      4.4
+     ]
+    }
+   },
+   "casa_adobe_LOD1": {
+    "tris": 332,
+    "min": [
+     -5.333,
+     -1.1,
+     -3.31
+    ],
+    "max": [
+     5.333,
+     4.545,
+     4.557
+    ],
+    "note": "white-washed adobe farmhouse, green dado, clay tiles, porch to +Z"
+   },
+   "casa_ladrillo": {
+    "tris": 4292,
+    "min": [
+     -8.036,
+     -1.1,
+     -3.098
+    ],
+    "max": [
+     5.076,
+     4.2,
+     5.68
+    ],
+    "note": "unfinished block house: slab with rebar, tank, annex under loose zinc, washing line on -X side",
+    "lod1": "casa_ladrillo_LOD1",
+    "lod1_from": 70,
+    "footing": 1.1,
+    "collide": {
+     "type": "box",
+     "min": [
+      -4.7,
+      0,
+      -2.9
+     ],
+     "max": [
+      4.8,
+      3,
+      3.1
+     ]
+    }
+   },
+   "casa_ladrillo_LOD1": {
+    "tris": 416,
+    "min": [
+     -4.7,
+     -1.1,
+     -3.1
+    ],
+    "max": [
+     5.05,
+     4.17,
+     3.85
+    ],
+    "note": "unfinished block house: slab with rebar, tank, annex under loose zinc, washing line on -X side"
+   },
+   "casa_zinc": {
+    "tris": 5767,
+    "min": [
+     -4.55,
+     -0.9,
+     -3.262
+    ],
+    "max": [
+     4.545,
+     6.101,
+     4.643
+    ],
+    "note": "tropical plank house on stilts, porch with hammock to +Z",
+    "lod1": "casa_zinc_LOD1",
+    "lod1_from": 70,
+    "footing": 1.1,
+    "collide": {
+     "type": "box",
+     "min": [
+      -3.9,
+      0,
+      -2.8
+     ],
+     "max": [
+      3.9,
+      4,
+      3.7
+     ]
+    }
+   },
+   "casa_zinc_LOD1": {
+    "tris": 509,
+    "min": [
+     -4.3,
+     -0.9,
+     -3.2
+    ],
+    "max": [
+     4.3,
+     4.81,
+     4.643
+    ],
+    "note": "tropical plank house on stilts, porch with hammock to +Z"
+   },
+   "tienda": {
+    "tris": 4201,
+    "min": [
+     -3.204,
+     -0.6,
+     -1.996
+    ],
+    "max": [
+     3.004,
+     2.75,
+     4.853
+    ],
+    "note": "roadside shop, awning and chairs to +Z",
+    "lod1": "tienda_LOD1",
+    "lod1_from": 70,
+    "footing": 1.1,
+    "collide": {
+     "type": "box",
+     "min": [
+      -2.3,
+      0,
+      -1.7
+     ],
+     "max": [
+      2.7,
+      3,
+      2.4
+     ]
+    }
+   },
+   "tienda_LOD1": {
+    "tris": 165,
+    "min": [
+     -2.557,
+     -0.6,
+     -1.95
+    ],
+    "max": [
+     2.65,
+     2.73,
+     3.987
+    ],
+    "note": "roadside shop, awning and chairs to +Z"
+   },
+   "establo": {
+    "tris": 3886,
+    "min": [
+     -4.77,
+     -0.606,
+     -2.902
+    ],
+    "max": [
+     4.77,
+     3.011,
+     2.948
+    ],
+    "note": "open cattle shed, open side to +Z",
+    "lod1": "establo_LOD1",
+    "lod1_from": 70,
+    "footing": 1.1,
+    "collide": {
+     "type": "box",
+     "min": [
+      -4.4,
+      0,
+      -2.4
+     ],
+     "max": [
+      4.3,
+      3,
+      2.4
+     ]
+    }
+   },
+   "establo_LOD1": {
+    "tris": 258,
+    "min": [
+     -4.75,
+     -0.601,
+     -2.85
+    ],
+    "max": [
+     4.75,
+     2.97,
+     2.95
+    ],
+    "note": "open cattle shed, open side to +Z"
+   }
+  },
+  "materials": {
+   "wall": {
+    "rough": 0.92,
+    "metal": 0
+   },
+   "roof": {
+    "rough": 0.86,
+    "metal": 0,
+    "double": true
+   },
+   "tile": {
+    "rough": 0.9,
+    "metal": 0,
+    "double": true
+   },
+   "zinc": {
+    "rough": 0.62,
+    "metal": 0.25,
+    "double": true
+   },
+   "plastic": {
+    "rough": 0.38,
+    "metal": 0
+   },
+   "tarp": {
+    "rough": 0.55,
+    "metal": 0,
+    "double": true
+   },
+   "roof2": {
+    "rough": 0.86,
+    "metal": 0,
+    "double": true
+   },
+   "zincp": {
+    "rough": 0.86,
+    "metal": 0,
+    "double": true
+   }
+  }
+ },
+ "bridge_concrete": {
+  "file": "bridge_concrete.glb",
+  "objects": {
+   "deck_unit": {
+    "tris": 1216,
+    "min": [
+     -3.74,
+     -1.15,
+     -0.0
+    ],
+    "max": [
+     3.76,
+     0.99,
+     4.0
+    ],
+    "length": 4.0,
+    "width": 7.4,
+    "carriageway": 6.5,
+    "note": "repeats along +Z every 4 m from z=0; road surface at y=0 (0.04 m lower at the kerbs); girders reach y=-1.15",
+    "collide": [
+     {
+      "type": "box",
+      "min": [
+       -3.77,
+       -0.4,
+       0
+      ],
+      "max": [
+       -3.3699999999999997,
+       0.99,
+       4
+      ]
+     },
+     {
+      "type": "box",
+      "min": [
+       3.3699999999999997,
+       -0.4,
+       0
+      ],
+      "max": [
+       3.77,
+       0.99,
+       4
+      ]
+     }
+    ]
+   },
+   "abutment": {
+    "tris": 2044,
+    "min": [
+     -7.009,
+     -5.275,
+     -3.53
+    ],
+    "max": [
+     6.744,
+     1.55,
+     0.708
+    ],
+    "note": "bearing face at z=0 looking to +Z, wing walls spread back to z=-3.3; turn 180 deg about Y for the far bank. Put it at the end of the first and last deck unit; 5.2 m high below the road",
+    "collide": [
+     {
+      "type": "box",
+      "min": [
+       -3.79,
+       -0.4,
+       -0.95
+      ],
+      "max": [
+       -3.3499999999999996,
+       1.06,
+       0
+      ]
+     },
+     {
+      "type": "box",
+      "min": [
+       3.3499999999999996,
+       -0.4,
+       -0.95
+      ],
+      "max": [
+       3.79,
+       1.06,
+       0
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "bridge_concrete": {
+    "rough": 0.9,
+    "metal": 0
+   }
+  }
+ },
+ "bridge_timber": {
+  "file": "bridge_timber.glb",
+  "objects": {
+   "deck_unit": {
+    "tris": 3324,
+    "min": [
+     -2.18,
+     -0.496,
+     -0.01
+    ],
+    "max": [
+     2.178,
+     1.045,
+     3.009
+    ],
+    "length": 3.0,
+    "width": 4.2,
+    "note": "repeats along +Z every 3 m from z=0; planks at y=0, wheel boards top at y=0.06, x = +-0.78 +- 0.26",
+    "collide": [
+     {
+      "type": "box",
+      "min": [
+       -2.12,
+       -0.1,
+       0
+      ],
+      "max": [
+       -1.8399999999999999,
+       1.0,
+       3
+      ]
+     },
+     {
+      "type": "box",
+      "min": [
+       1.8399999999999999,
+       -0.1,
+       0
+      ],
+      "max": [
+       2.12,
+       1.0,
+       3
+      ]
+     }
+    ]
+   },
+   "deck_unit_b": {
+    "tris": 3298,
+    "min": [
+     -2.19,
+     -0.496,
+     -0.01
+    ],
+    "max": [
+     2.188,
+     1.023,
+     3.009
+    ],
+    "length": 3.0,
+    "width": 4.2,
+    "note": "same with half a plank and one rail missing: mix in, turn 180 deg for variety (then place at z+3)",
+    "collide": [
+     {
+      "type": "box",
+      "min": [
+       -2.12,
+       -0.1,
+       0
+      ],
+      "max": [
+       -1.8399999999999999,
+       1.0,
+       3
+      ]
+     },
+     {
+      "type": "box",
+      "min": [
+       1.8399999999999999,
+       -0.1,
+       0
+      ],
+      "max": [
+       2.12,
+       1.0,
+       3
+      ]
+     }
+    ]
+   },
+   "abutment": {
+    "tris": 5740,
+    "min": [
+     -4.376,
+     -4.114,
+     -2.991
+    ],
+    "max": [
+     4.309,
+     0.004,
+     0.136
+    ],
+    "note": "log crib, face at z=0 looking to +Z, body to -Z 2.8 m; earth ramp on top at y=-0.05; turn 180 deg for the far bank"
+   }
+  },
+  "materials": {
+   "bridge_timber": {
+    "rough": 0.9,
+    "metal": 0
+   }
+  }
+ },
+ "drainage": {
+  "file": "drainage.glb",
+  "objects": {
+   "gutter_unit": {
+    "tris": 242,
+    "min": [
+     -0.025,
+     -0.45,
+     -0.0
+    ],
+    "max": [
+     1.105,
+     0.034,
+     3.0
+    ],
+    "length": 3.0,
+    "note": "repeats along +Z every 3 m from z=0; x=0 is the road edge (y=0 is the road surface there), the bank starts at x=1.0; for the left side of the road turn 180 deg about Y"
+   },
+   "gutter_unit_b": {
+    "tris": 656,
+    "min": [
+     -0.024,
+     -0.45,
+     -0.0
+    ],
+    "max": [
+     1.101,
+     0.072,
+     3.0
+    ],
+    "length": 3.0,
+    "note": "broken and silted-up variant, same ends: mix in about 1 of 5"
+   },
+   "headwall": {
+    "tris": 2500,
+    "min": [
+     -2.26,
+     -1.337,
+     -1.6
+    ],
+    "max": [
+     2.26,
+     0.326,
+     1.551
+    ],
+    "note": "culvert outlet: face looks to +Z, y=0 is about road level, pipe centre at y=-0.62, wings run to z=1.0; put the wall top at the edge of the fill",
+    "collide": {
+     "type": "box",
+     "min": [
+      -1.4,
+      -1.2,
+      -0.3
+     ],
+     "max": [
+      1.4,
+      0.32,
+      0.1
+     ]
+    }
+   },
+   "inlet": {
+    "tris": 530,
+    "min": [
+     -0.65,
+     -1.15,
+     -0.65
+    ],
+    "max": [
+     0.65,
+     0.091,
+     0.65
+    ],
+    "note": "drop box 1.3 x 1.3 m sunk into the ditch, rim at y=0.06; the pipe mouth is on the -X side (road)"
+   }
+  },
+  "materials": {
+   "drainage": {
+    "rough": 0.92,
+    "metal": 0,
+    "note": "lower roughness to about 0.5 in the invert when wet"
+   }
+  }
+ },
+ "farm": {
+  "file": "farm.glb",
+  "objects": {
+   "milk_stand": {
+    "tris": 3350,
+    "min": [
+     -0.81,
+     -0.353,
+     -0.536
+    ],
+    "max": [
+     1.349,
+     1.559,
+     0.524
+    ],
+    "collide": {
+     "type": "box",
+     "min": [
+      -0.85,
+      0,
+      -0.5
+     ],
+     "max": [
+      1.35,
+      1.5,
+      0.5
+     ]
+    }
+   },
+   "firewood": {
+    "tris": 3252,
+    "min": [
+     -1.063,
+     -0.303,
+     -0.255
+    ],
+    "max": [
+     1.059,
+     1.123,
+     0.254
+    ],
+    "collide": {
+     "type": "box",
+     "min": [
+      -1.05,
+      0,
+      -0.26
+     ],
+     "max": [
+      1.05,
+      1,
+      0.26
+     ]
+    }
+   },
+   "sacks": {
+    "tris": 3002,
+    "min": [
+     -0.717,
+     -0.077,
+     -0.809
+    ],
+    "max": [
+     1.027,
+     0.957,
+     0.599
+    ],
+    "collide": {
+     "type": "cyl",
+     "r": 0.7,
+     "h": 0.8
+    }
+   },
+   "hay": {
+    "tris": 650,
+    "min": [
+     -1.426,
+     -0.204,
+     -1.514
+    ],
+    "max": [
+     1.136,
+     2.151,
+     1.324
+    ],
+    "collide": {
+     "type": "cyl",
+     "r": 1.1,
+     "h": 1.7
+    }
+   },
+   "tyre": {
+    "tris": 974,
+    "min": [
+     -0.503,
+     -0.037,
+     -0.5
+    ],
+    "max": [
+     0.503,
+     0.237,
+     0.5
+    ],
+    "collide": {
+     "type": "cyl",
+     "r": 0.5,
+     "h": 0.2
+    }
+   },
+   "drum": {
+    "tris": 824,
+    "min": [
+     -0.298,
+     0.0,
+     -0.296
+    ],
+    "max": [
+     0.298,
+     0.88,
+     0.296
+    ],
+    "collide": {
+     "type": "cyl",
+     "r": 0.3,
+     "h": 0.9
+    }
+   },
+   "trough": {
+    "tris": 194,
+    "min": [
+     -0.95,
+     -0.2,
+     -0.36
+    ],
+    "max": [
+     1.083,
+     0.793,
+     0.36
+    ],
+    "collide": {
+     "type": "box",
+     "min": [
+      -0.95,
+      0,
+      -0.36
+     ],
+     "max": [
+      0.95,
+      0.52,
+      0.36
+     ]
+    }
+   },
+   "wheelbarrow": {
+    "tris": 1268,
+    "min": [
+     -0.337,
+     -0.009,
+     -0.923
+    ],
+    "max": [
+     0.337,
+     0.63,
+     1.055
+    ],
+    "collide": {
+     "type": "cyl",
+     "r": 0.5,
+     "h": 0.6
+    }
+   },
+   "crates": {
+    "tris": 4344,
+    "min": [
+     -0.303,
+     0.0,
+     -0.302
+    ],
+    "max": [
+     0.978,
+     0.9,
+     0.209
+    ],
+    "collide": {
+     "type": "box",
+     "min": [
+      -0.3,
+      0,
+      -0.25
+     ],
+     "max": [
+      0.95,
+      0.9,
+      0.25
+     ]
+    }
+   }
+  },
+  "materials": {
+   "farm": {
+    "rough": 0.88
+   },
+   "farm2": {
+    "rough": 0.8,
+    "double": true
+   },
+   "alu": {
+    "rough": 0.42,
+    "metal": 0.55
+   },
+   "wet": {
+    "rough": 0.08,
+    "note": "still water"
+   },
+   "plastic": {
+    "rough": 0.5,
+    "double": true
+   }
+  }
+ },
+ "shrine": {
+  "file": "shrine.glb",
+  "objects": {
+   "shrine": {
+    "tris": 2862,
+    "min": [
+     -0.62,
+     -0.505,
+     -0.504
+    ],
+    "max": [
+     0.62,
+     2.46,
+     0.553
+    ],
+    "collide": {
+     "type": "box",
+     "min": [
+      -0.62,
+      0,
+      -0.5
+     ],
+     "max": [
+      0.62,
+      2.2,
+      0.55
+     ]
+    },
+    "note": "front to +Z"
+   },
+   "cross": {
+    "tris": 2090,
+    "min": [
+     -0.388,
+     -0.303,
+     -0.396
+    ],
+    "max": [
+     0.452,
+     1.05,
+     0.342
+    ],
+    "collide": {
+     "type": "cyl",
+     "r": 0.2,
+     "h": 1
+    },
+    "note": "front to +Z"
+   }
+  },
+  "materials": {
+   "farm": {
+    "rough": 0.88
+   },
+   "alu": {
+    "rough": 0.42,
+    "metal": 0.55
+   },
+   "plastic": {
+    "rough": 0.5,
+    "double": true
+   }
+  }
+ },
+ "walls": {
+  "file": "walls.glb",
+  "objects": {
+   "gabion_unit": {
+    "tris": 7409,
+    "min": [
+     -1.023,
+     -0.076,
+     -0.065
+    ],
+    "max": [
+     0.197,
+     1.071,
+     2.089
+    ],
+    "length": 2.0,
+    "note": "2 m along +Z, 1 m high, 1 m deep behind the face at x=0 (faces +X); stack courses with 0.3-0.5 m setback",
+    "lod1": "gabion_unit_LOD1",
+    "lod1_from": 38,
+    "collide": {
+     "type": "box",
+     "min": [
+      -1,
+      0,
+      0
+     ],
+     "max": [
+      0.08,
+      1,
+      2
+     ]
+    }
+   },
+   "stonewall_unit": {
+    "tris": 1035,
+    "min": [
+     -1.0,
+     -0.8,
+     -0.0
+    ],
+    "max": [
+     0.276,
+     2.62,
+     4.0
+    ],
+    "length": 4.0,
+    "note": "repeats along +Z every 4 m; face to +X, foot at x=0, battered back 1:8, foot goes 0.8 m below ground",
+    "lod1": "stonewall_unit_LOD1",
+    "lod1_from": 38,
+    "collide": {
+     "type": "box",
+     "min": [
+      -0.8,
+      0,
+      0
+     ],
+     "max": [
+      0.05,
+      2.62,
+      4
+     ]
+    }
+   },
+   "concretewall_unit": {
+    "tris": 339,
+    "min": [
+     -0.5,
+     -0.8,
+     -0.0
+    ],
+    "max": [
+     0.246,
+     3.0,
+     4.136
+    ],
+    "length": 4.0,
+    "note": "repeats along +Z every 4 m; face to +X",
+    "lod1": "concretewall_unit_LOD1",
+    "lod1_from": 38,
+    "collide": {
+     "type": "box",
+     "min": [
+      -0.5,
+      0,
+      0
+     ],
+     "max": [
+      0.02,
+      3,
+      4
+     ]
+    }
+   },
+   "gabion_unit_LOD1": {
+    "tris": 2448,
+    "min": [
+     -1.007,
+     -0.058,
+     -0.088
+    ],
+    "max": [
+     0.125,
+     1.113,
+     2.103
+    ],
+    "length": 2.0,
+    "note": "2 m along +Z, 1 m high, 1 m deep behind the face at x=0 (faces +X); stack courses with 0.3-0.5 m setback"
+   },
+   "stonewall_unit_LOD1": {
+    "tris": 42,
+    "min": [
+     -1.0,
+     -0.8,
+     -0.0
+    ],
+    "max": [
+     0.004,
+     2.62,
+     4.0
+    ],
+    "length": 4.0,
+    "note": "repeats along +Z every 4 m; face to +X, foot at x=0, battered back 1:8, foot goes 0.8 m below ground"
+   },
+   "concretewall_unit_LOD1": {
+    "tris": 26,
+    "min": [
+     -0.5,
+     -0.8,
+     -0.0
+    ],
+    "max": [
+     0.0,
+     3.0,
+     4.0
+    ],
+    "length": 4.0,
+    "note": "repeats along +Z every 4 m; face to +X"
+   }
+  },
+  "materials": {
+   "gabion": {
+    "rough": 0.92
+   },
+   "stonewall": {
+    "rough": 0.93
+   },
+   "concretewall": {
+    "rough": 0.9
+   },
+   "gabion_wire": {
+    "rough": 0.6,
+    "metal": 0.3,
+    "double": true,
+    "alphaTest": 0.5
+   },
+   "leaf": {
+    "rough": 0.7,
+    "double": true,
+    "alphaTest": 0.5
+   }
+  }
+ },
+ "cattle": {
+  "file": "cattle.glb",
+  "objects": {
+   "cow_a": {
+    "tris": 6680,
+    "min": [
+     -0.333,
+     -0.0,
+     -1.027
+    ],
+    "max": [
+     0.332,
+     1.499,
+     1.461
+    ],
+    "note": "standing Normande dairy cow",
+    "lod1": "cow_a_LOD1",
+    "lod1_from": 35,
+    "collide": {
+     "type": "box",
+     "min": [
+      -0.35,
+      0,
+      -1.0
+     ],
+     "max": [
+      0.35,
+      1.35,
+      1.35
+     ]
+    }
+   },
+   "cow_b": {
+    "tris": 6512,
+    "min": [
+     -0.336,
+     -0.0,
+     -1.028
+    ],
+    "max": [
+     0.334,
+     1.396,
+     1.176
+    ],
+    "note": "grazing black and white dairy cow, head down",
+    "lod1": "cow_b_LOD1",
+    "lod1_from": 35,
+    "collide": {
+     "type": "box",
+     "min": [
+      -0.35,
+      0,
+      -1.0
+     ],
+     "max": [
+      0.35,
+      1.35,
+      1.15
+     ]
+    }
+   },
+   "cow_c": {
+    "tris": 6675,
+    "min": [
+     -0.42,
+     -0.031,
+     -0.979
+    ],
+    "max": [
+     0.553,
+     1.232,
+     1.329
+    ],
+    "note": "lying zebu, legs folded, head up",
+    "lod1": "cow_c_LOD1",
+    "lod1_from": 35,
+    "collide": {
+     "type": "box",
+     "min": [
+      -0.42,
+      0,
+      -0.95
+     ],
+     "max": [
+      0.5,
+      0.85,
+      1.25
+     ]
+    }
+   },
+   "cow_d": {
+    "tris": 6680,
+    "min": [
+     -0.299,
+     -0.001,
+     -1.0
+    ],
+    "max": [
+     0.298,
+     1.709,
+     1.389
+    ],
+    "note": "standing grey Brahman cow, hump and dewlap",
+    "lod1": "cow_d_LOD1",
+    "lod1_from": 35,
+    "collide": {
+     "type": "box",
+     "min": [
+      -0.32,
+      0,
+      -0.95
+     ],
+     "max": [
+      0.32,
+      1.45,
+      1.3
+     ]
+    }
+   },
+   "calf": {
+    "tris": 5788,
+    "min": [
+     -0.241,
+     -0.0,
+     -0.509
+    ],
+    "max": [
+     0.23,
+     1.004,
+     0.683
+    ],
+    "note": "highland calf, brown and white, 0.85 m at the shoulder",
+    "lod1": "calf_LOD1",
+    "lod1_from": 35,
+    "collide": {
+     "type": "box",
+     "min": [
+      -0.18,
+      0,
+      -0.49
+     ],
+     "max": [
+      0.18,
+      0.86,
+      0.66
+     ]
+    }
+   },
+   "calf_z": {
+    "tris": 5786,
+    "min": [
+     -0.223,
+     -0.0,
+     -0.501
+    ],
+    "max": [
+     0.212,
+     1.095,
+     0.656
+    ],
+    "note": "pale zebu calf",
+    "lod1": "calf_z_LOD1",
+    "lod1_from": 35,
+    "collide": {
+     "type": "box",
+     "min": [
+      -0.18,
+      0,
+      -0.48
+     ],
+     "max": [
+      0.18,
+      0.9,
+      0.63
+     ]
+    }
+   },
+   "cow_a_LOD1": {
+    "tris": 887,
+    "min": [
+     -0.33,
+     -0.0,
+     -1.028
+    ],
+    "max": [
+     0.328,
+     1.502,
+     1.466
+    ],
+    "note": ""
+   },
+   "cow_b_LOD1": {
+    "tris": 855,
+    "min": [
+     -0.33,
+     0.0,
+     -1.033
+    ],
+    "max": [
+     0.326,
+     1.392,
+     1.177
+    ],
+    "note": ""
+   },
+   "cow_c_LOD1": {
+    "tris": 887,
+    "min": [
+     -0.43,
+     -0.039,
+     -0.98
+    ],
+    "max": [
+     0.525,
+     1.237,
+     1.333
+    ],
+    "note": ""
+   },
+   "cow_d_LOD1": {
+    "tris": 885,
+    "min": [
+     -0.307,
+     -0.002,
+     -0.997
+    ],
+    "max": [
+     0.313,
+     1.712,
+     1.387
+    ],
+    "note": ""
+   },
+   "calf_LOD1": {
+    "tris": 854,
+    "min": [
+     -0.241,
+     -0.0,
+     -0.506
+    ],
+    "max": [
+     0.23,
+     1.008,
+     0.684
+    ],
+    "note": ""
+   },
+   "calf_z_LOD1": {
+    "tris": 856,
+    "min": [
+     -0.223,
+     -0.0,
+     -0.501
+    ],
+    "max": [
+     0.211,
+     1.098,
+     0.653
+    ],
+    "note": ""
+   }
+  },
+  "materials": {
+   "cow_a": {
+    "rough": 0.92
+   },
+   "cow_b": {
+    "rough": 0.88
+   },
+   "cow_c": {
+    "rough": 0.88
+   },
+   "cow_d": {
+    "rough": 0.88
+   },
+   "calf": {
+    "rough": 0.92
+   },
+   "calf_z": {
+    "rough": 0.88
+   }
+  }
+ },
+ "truck": {
+  "file": "truck.glb",
+  "objects": {
+   "truck": {
+    "tris": 24624,
+    "min": [
+     -1.247,
+     -0.004,
+     -3.458
+    ],
+    "max": [
+     1.247,
+     2.813,
+     3.431
+    ],
+    "lod1": "truck_LOD1",
+    "lod1_from": 55,
+    "note": "parked, front to +Z, centre between the axles; doors carry the painted number SUA 284; side panes are wound down",
+    "collide": [
+     {
+      "type": "box",
+      "min": [
+       -1.1,
+       0,
+       -3.4
+      ],
+      "max": [
+       1.1,
+       2.6,
+       3.38
+      ]
+     }
+    ]
+   },
+   "truck_LOD1": {
+    "tris": 2078,
+    "min": [
+     -1.248,
+     -0.005,
+     -3.452
+    ],
+    "max": [
+     1.248,
+     2.833,
+     3.402
+    ]
+   }
+  },
+  "materials": {
+   "truckcab": {
+    "rough": 0.55,
+    "note": "chalked paint"
+   },
+   "truck": {
+    "rough": 0.85
+   },
+   "truck_glass": {
+    "rough": 0.12,
+    "note": "opaque dirty glass with painted depth; keep it opaque"
+   },
+   "truck_chrome": {
+    "rough": 0.38,
+    "metal": 0.5
+   },
+   "truck_flap": {
+    "rough": 0.85,
+    "double": true
+   }
+  }
+ }
+}

@@ -1,0 +1,146 @@
+[
+ {
+  "name": "asphalt",
+  "size": 2.0,
+  "avg": [
+   0.1383,
+   0.1335,
+   0.1237
+  ],
+  "amp": 0.0102,
+  "rough": 0.884,
+  "notes": "Worn, bleached mountain asphalt without cracks. Roughness dips on polished stone tops."
+ },
+ {
+  "name": "laterite",
+  "size": 2.0,
+  "avg": [
+   0.265,
+   0.122,
+   0.064
+  ],
+  "amp": 0.026,
+  "rough": 0.898,
+  "notes": "Packed red-orange earth with embedded pebbles and fine cracks. Wet it by darkening to about 0.45x and lowering roughness."
+ },
+ {
+  "name": "gravel",
+  "size": 1.6,
+  "avg": [
+   0.196,
+   0.18,
+   0.153
+  ],
+  "amp": 0.0416,
+  "rough": 0.907,
+  "notes": "Loose grey-brown road stone (2-6 cm) in grit."
+ },
+ {
+  "name": "mud",
+  "size": 1.8,
+  "avg": [
+   0.081,
+   0.055,
+   0.035
+  ],
+  "amp": 0.025,
+  "rough": 0.556,
+  "notes": "Wet churned mud. Dents are already glossy (roughness about 0.15); fill them with the puddle plane where height < 0.35."
+ },
+ {
+  "name": "pasture",
+  "size": 1.8,
+  "avg": [
+   0.094,
+   0.1,
+   0.041
+  ],
+  "amp": 0.0389,
+  "rough": 0.863,
+  "notes": "Short lumpy kikuyu from above, muted green with dry blades. Put pasture tufts on it near the camera."
+ },
+ {
+  "name": "litter",
+  "size": 1.8,
+  "avg": [
+   0.112,
+   0.077,
+   0.046
+  ],
+  "amp": 0.0279,
+  "rough": 0.83,
+  "notes": "Forest floor: brown broad leaves, twigs, needles."
+ },
+ {
+  "name": "moss",
+  "size": 1.4,
+  "avg": [
+   0.055,
+   0.067,
+   0.022
+  ],
+  "amp": 0.032,
+  "rough": 0.811,
+  "notes": "Moss carpet with small ferns over damp dark soil."
+ },
+ {
+  "name": "clay",
+  "size": 2.4,
+  "avg": [
+   0.211,
+   0.1339,
+   0.0731
+  ],
+  "amp": 0.0998,
+  "rough": 0.896,
+  "notes": "Exposed cut bank. The rills run along image Y (v), so map v down the slope."
+ },
+ {
+  "name": "rock",
+  "size": 3.0,
+  "avg": [
+   0.18,
+   0.172,
+   0.146
+  ],
+  "amp": 0.1361,
+  "rough": 0.818,
+  "notes": "Weathered grey sandstone, jointed, with lichen crusts and algae in the hollows."
+ },
+ {
+  "name": "concrete",
+  "size": 2.0,
+  "avg": [
+   0.2045,
+   0.1968,
+   0.1677
+  ],
+  "amp": 0.0237,
+  "rough": 0.864,
+  "notes": "Old stained concrete. Stains run along image Y (v): map v down the wall. No joints: the ditch and wall geometry has them."
+ },
+ {
+  "name": "straw",
+  "size": 1.8,
+  "avg": [
+   0.196,
+   0.158,
+   0.084
+  ],
+  "amp": 0.026,
+  "rough": 0.8,
+  "notes": "Bleached tussock thatch from above. Put straw tussocks on it near the camera."
+ },
+ {
+  "name": "soil",
+  "size": 1.8,
+  "avg": [
+   0.064,
+   0.045,
+   0.03
+  ],
+  "amp": 0.0872,
+  "rough": 0.893,
+  "notes": "Dark tilled earth with small clods and bits of straw."
+ }
+]

@@ -1,0 +1,546 @@
+{
+ "ceiba": {
+  "variants": {
+   "a": {
+    "height": 35.14,
+    "radius": 17.6,
+    "trunk": 0.92,
+    "imp": {
+     "w": 39.948,
+     "h": 35.657,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     12870,
+     3288
+    ]
+   },
+   "b": {
+    "height": 31.42,
+    "radius": 15.54,
+    "trunk": 0.85,
+    "imp": {
+     "w": 38.249,
+     "h": 31.733,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     11012,
+     2952
+    ]
+   }
+  },
+  "kind": "tree",
+  "notes": "Emergent: one every 150-300 m, towering over the canopy, or alone in pasture and at the ford. Buttresses need about 4 m of clear ground."
+ },
+ "caracoli": {
+  "variants": {
+   "a": {
+    "height": 25.88,
+    "radius": 9.95,
+    "trunk": 0.54,
+    "imp": {
+     "w": 23.873,
+     "h": 26.197,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     11354,
+     3132
+    ]
+   },
+   "b": {
+    "height": 24.29,
+    "radius": 10.02,
+    "trunk": 0.51,
+    "imp": {
+     "w": 24.826,
+     "h": 24.569,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     9374,
+     2684
+    ]
+   },
+   "c": {
+    "height": 20.84,
+    "radius": 7.82,
+    "trunk": 0.37,
+    "imp": {
+     "w": 19.071,
+     "h": 21.084,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     7170,
+     2160
+    ]
+   },
+   "d": {
+    "height": 16.53,
+    "radius": 7.89,
+    "trunk": 0.37,
+    "imp": {
+     "w": 18.887,
+     "h": 16.692,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     6404,
+     2068
+    ]
+   }
+  },
+  "kind": "tree",
+  "notes": "Main canopy tree of the forest behind the edge scrub and along streams; 6-10 m apart, mix all four variants."
+ },
+ "yarumo": {
+  "variants": {
+   "a": {
+    "height": 12.8,
+    "radius": 5.67,
+    "trunk": 0.13,
+    "imp": {
+     "w": 12.164,
+     "h": 12.991,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     11425,
+     1933
+    ]
+   },
+   "b": {
+    "height": 8.65,
+    "radius": 3.7,
+    "trunk": 0.1,
+    "imp": {
+     "w": 8.209,
+     "h": 8.796,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     10090,
+     1708
+    ]
+   }
+  },
+  "kind": "tree",
+  "notes": "Pioneer of light: forest edge, landslips, river banks, in loose groups of 2-5 in front of the canopy trees."
+ },
+ "sotobosque": {
+  "variants": {
+   "a": {
+    "height": 7.38,
+    "radius": 1.7,
+    "trunk": 0.06,
+    "imp": {
+     "w": 4.475,
+     "h": 7.473,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     1510,
+     286
+    ]
+   },
+   "b": {
+    "height": 6.04,
+    "radius": 1.73,
+    "trunk": 0.0,
+    "imp": {
+     "w": 4.834,
+     "h": 6.17,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     2274,
+     427
+    ]
+   },
+   "c": {
+    "height": 5.15,
+    "radius": 1.45,
+    "trunk": 0.0,
+    "imp": {
+     "w": 4.028,
+     "h": 5.219,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     1656,
+     312
+    ]
+   },
+   "d": {
+    "height": 3.52,
+    "radius": 1.13,
+    "trunk": 0.0,
+    "imp": {
+     "w": 3.422,
+     "h": 3.555,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     1662,
+     315
+    ]
+   }
+  },
+  "kind": "tree",
+  "notes": "Understorey saplings: fill between canopy trunks and just behind the scrub, 1.5-3 m apart."
+ },
+ "palma": {
+  "variants": {
+   "a": {
+    "height": 14.8,
+    "radius": 3.68,
+    "trunk": 0.18,
+    "imp": {
+     "w": 10.047,
+     "h": 15.056,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     4428,
+     912
+    ]
+   },
+   "b": {
+    "height": 11.06,
+    "radius": 3.19,
+    "trunk": 0.2,
+    "imp": {
+     "w": 9.454,
+     "h": 11.244,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     5076,
+     1024
+    ]
+   },
+   "c": {
+    "height": 9.06,
+    "radius": 3.72,
+    "trunk": 0.2,
+    "imp": {
+     "w": 10.182,
+     "h": 9.28,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     4292,
+     888
+    ]
+   }
+  },
+  "kind": "tree",
+  "notes": "Tall palms: singly or in threes in the forest edge and in wet pasture."
+ },
+ "palmito": {
+  "variants": {
+   "a": {
+    "height": 2.99,
+    "radius": 3.03,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     502,
+     156
+    ]
+   },
+   "b": {
+    "height": 1.78,
+    "radius": 2.46,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     438,
+     116
+    ]
+   },
+   "c": {
+    "height": 1.68,
+    "radius": 1.21,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     906,
+     276
+    ]
+   }
+  },
+  "kind": "shrub",
+  "notes": "Shade palms under the trees and at the edge; c is palmicha (fan leaves)."
+ },
+ "platano": {
+  "variants": {
+   "a": {
+    "height": 4.29,
+    "radius": 1.92,
+    "trunk": 0.12,
+    "imp": null,
+    "tris": [
+     1058,
+     212
+    ]
+   },
+   "b": {
+    "height": 3.15,
+    "radius": 1.64,
+    "trunk": 0.12,
+    "imp": null,
+    "tris": [
+     764,
+     158
+    ]
+   },
+   "c": {
+    "height": 3.55,
+    "radius": 1.93,
+    "trunk": 0.12,
+    "imp": null,
+    "tris": [
+     1066,
+     216
+    ]
+   }
+  },
+  "kind": "shrub",
+  "notes": "Plantain clumps: around houses, on stream banks, in rows 2.5-3 m apart in plots."
+ },
+ "heliconia": {
+  "variants": {
+   "a": {
+    "height": 2.59,
+    "radius": 1.64,
+    "trunk": 0.0,
+    "imp": null,
+    "tris": [
+     968,
+     184
+    ]
+   },
+   "b": {
+    "height": 2.14,
+    "radius": 1.42,
+    "trunk": 0.0,
+    "imp": null,
+    "tris": [
+     860,
+     136
+    ]
+   },
+   "c": {
+    "height": 2.35,
+    "radius": 1.65,
+    "trunk": 0.0,
+    "imp": null,
+    "tris": [
+     908,
+     152
+    ]
+   },
+   "d": {
+    "height": 1.3,
+    "radius": 1.07,
+    "trunk": 0.0,
+    "imp": null,
+    "tris": [
+     816,
+     136
+    ]
+   }
+  },
+  "kind": "shrub",
+  "notes": "Wet ground: ditches, stream banks, the ford and the bridge abutments, forest edge in clumps. a and c carry red bracts."
+ },
+ "monstera": {
+  "variants": {
+   "a": {
+    "height": 1.52,
+    "radius": 1.25,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     624,
+     106
+    ]
+   },
+   "b": {
+    "height": 0.66,
+    "radius": 0.6,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     576,
+     98
+    ]
+   },
+   "c": {
+    "height": 1.03,
+    "radius": 0.73,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     624,
+     106
+    ]
+   }
+  },
+  "kind": "shrub",
+  "notes": "Aroids at the foot of trees, on banks and in ditches."
+ },
+ "guadua": {
+  "variants": {
+   "a": {
+    "height": 16.17,
+    "radius": 9.27,
+    "trunk": 1.45,
+    "imp": {
+     "w": 20.903,
+     "h": 16.984,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     10510,
+     3318
+    ]
+   },
+   "b": {
+    "height": 12.41,
+    "radius": 7.17,
+    "trunk": 1.12,
+    "imp": {
+     "w": 16.561,
+     "h": 13.062,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     7685,
+     2416
+    ]
+   }
+  },
+  "kind": "tree",
+  "notes": "Giant bamboo clumps at every stream crossing and gully; trunk radius is the radius of the whole clump base."
+ },
+ "bejuco": {
+  "variants": {
+   "a": {
+    "height": 5.32,
+    "radius": 1.1,
+    "trunk": 0.0,
+    "imp": null,
+    "tris": [
+     1172,
+     32
+    ]
+   },
+   "b": {
+    "height": 8.7,
+    "radius": 1.73,
+    "trunk": 0.0,
+    "imp": null,
+    "tris": [
+     1224,
+     38
+    ]
+   },
+   "c": {
+    "height": 4.04,
+    "radius": 1.22,
+    "trunk": 0.0,
+    "imp": null,
+    "tris": [
+     596,
+     32
+    ]
+   }
+  },
+  "kind": "shrub",
+  "notes": "HANGS: origin at the TOP, grows down to -height. Hang from limbs at the forest edge and across gaps; faces +Z and -Z, radius is the half width."
+ },
+ "matorral": {
+  "variants": {
+   "a": {
+    "height": 1.91,
+    "radius": 1.34,
+    "trunk": 0.0,
+    "imp": null,
+    "tris": [
+     1342,
+     344
+    ]
+   },
+   "b": {
+    "height": 1.89,
+    "radius": 1.41,
+    "trunk": 0.0,
+    "imp": null,
+    "tris": [
+     1335,
+     333
+    ]
+   },
+   "c": {
+    "height": 2.59,
+    "radius": 1.16,
+    "trunk": 0.0,
+    "imp": null,
+    "tris": [
+     1393,
+     363
+    ]
+   },
+   "d": {
+    "height": 2.14,
+    "radius": 1.32,
+    "trunk": 0.0,
+    "imp": null,
+    "tris": [
+     1337,
+     341
+    ]
+   }
+  },
+  "kind": "shrub",
+  "notes": "Roadside wall: overlap at 1.2-1.5 m centres in two or three staggered rows, turned at random about Y, scale 0.8-1.25."
+ }
+}

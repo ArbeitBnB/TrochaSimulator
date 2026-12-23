@@ -1,0 +1,294 @@
+Trocha. Car names are used only to say which real cars these models are drawn after; the game is not connected with their makers.
+
+Made with three.js (MIT licence, three.js authors).
+
+ANDEAN VEGETATION (public/assets/veg: encenillo, aliso, eucalipto, helecho, chusque, arbusto, zarza, frailejon, agave, bromelia)
+
+All geometry, branching, atlases and impostors are original work, built by the scripts in art/andes. No third-party model was used, only the photographic textures below.
+Leaves of eucalipto, aliso, chusque, zarza, frailejon, agave, bromelia and part of arbusto, all flowers, lichen and moss are painted and modelled by those scripts (no photograph).
+Changes common to every texture: single twigs, fronds and bark patches cut out, cleaned, recoloured to subdued highland greens, laid out on new three-dimensional twigs and rendered with Cycles into new atlases; new normal maps; converted to WebP.
+Most source files reached this project through the media collection of the game Stunt Rally 3 (github.com/stuntrally/tracks3), whose credits lists name the authors below.
+
+File: foliage/andes/twig21g1.png, twig22g1.png, twig33g1.png (used in arbusto a, zarza, encenillo)
+Title: Branches textures pack 01, 02, 03
+Author: yughues (Nobiax); recoloured by CryHam
+Licence: CC0
+Source: https://opengameart.org/content/branches-textures-pack-01 (also -02 and -03)
+
+File: foliage/andes/fern.png, fern2.png (used in helecho fronds, encenillo epiphytes)
+Title: Fern pack; Fern v2.1 double sided pack
+Author: yughues / Nobiax
+Licence: CC-BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+Source: https://opengameart.org/content/fern-pack and https://opengameart.org/content/fern-v21-double-sided-pack
+Changes: pinnae cut from the photographs and assembled into 2 m tree-fern fronds; brown version for the dead fronds
+
+File: foliage/bark/tree_jng_bark.png (used in helecho trunk, arbusto stems)
+Title: Tree Wind System
+Author: TechArtBGN
+Licence: CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Source: https://sketchfab.com/3d-models/tree-wind-system-87a2022bd8ad4c85b4d11825143e4e77
+Changes: only its brightness pattern is used, under new colours
+
+File: foliage/bark/oak_color_1k.jpg, oak_normal_1k.jpg, willow_color_1k.jpg, ash_color.png (used in encenillo, aliso and eucalipto bark; ash leaves in arbusto d)
+Title: textures of EZ-Tree 1.1.0 (bark originally from Poly Haven, CC0)
+Author: Daniel Greenheck
+Licence: MIT, Copyright (c) 2024 Daniel Greenheck
+Source: https://github.com/dgreenheck/ez-tree
+
+File: ground/moss_ground_d.jpg, moss_plants_d.jpg (used in the moss of the encenillo bark)
+Title: ground textures by Nobiax / yughues
+Author: Nobiax / yughues, edits by CryHam
+Licence: CC0
+Source: https://github.com/stuntrally/tracks3 (credits list _terrain.txt)
+
+Ground job: public/assets/ground/*, public/assets/veg/{pasture,tallgrass,straw,herbs,fern,litterbits,deadwood,pine}*, public/assets/props/rocks.*
+All geometry, height maps and the final texture sheets were made for this project by script (art/ground/*). Photographic sources:
+
+file: art/src/pine-forest-ruins-f35-b10.glb (textures forest_leaves_04, forest_ground_04, rocky_trail, moss, pine_cover_01, fern_02, grass_medium_01,
+      pine_twig, fir_twig, pine_bark; geometry of three pine trees)
+title: Pine Forest (scene), glTF conversion of the Babylon Lite volumetric fog demo
+author: Poly Haven and its artists
+licence: CC0 1.0
+source: https://polyhaven.com/collections/pine_forest
+changes: decoded offline; layers cleaned of single features, light removed, regraded, heights integrated from the normal maps (laterite, gravel, mud, litter, moss,
+         clay, soil, straw base); leaves, twigs, fern fronds and blades cut out and recomposed into card atlases; pine trunk lines, branches and needle clusters
+         reused with new twig cards built from the photographed needles
+
+file: art/src/asphalt/asphalt_02_diff_1k.jpg, asphalt_02_rough_1k.jpg
+title: Asphalt 02 (Poly Haven), as shipped with the "Traffic Cone" glTF model (art/src/asphalt/LICENSE.md)
+author: Poly Haven; model packaging as stated in the licence file
+licence: CC-BY 4.0 and CC0 1.0 as stated in art/src/asphalt/LICENSE.md
+source: https://polyhaven.com/a/asphalt_02 (inferred from the file name)
+changes: cracks healed, flattened, bleached, height derived (asphalt)
+
+file: art/src/ground/rock_face_03_diff_1k.jpg, rock_face_03_nor_1k.jpg
+title: Rock Face 03
+author: Dario Barresi (photography), Rico Cilliers (processing), Poly Haven
+licence: CC0 1.0
+source: https://polyhaven.com/a/rock_face_03
+changes: regraded to grey, lichen and algae added, height from the normal map (rock layer, rocks.glb, detail in clay, soil and concrete)
+
+file: art/src/ground/dirt_aerial_02_diff_1k.jpg, dirt_aerial_02_nor_1k.jpg
+title: Dirt Aerial 02
+author: Rob Tuytel, Poly Haven
+licence: CC0 1.0
+source: https://polyhaven.com/a/dirt_aerial_02
+changes: used as fine grain (laterite, mud, clay, soil, concrete, cut wood)
+
+file: art/src/ground/grass_green_d.jpg, grass_green_n.jpg, moss_ground_d.jpg
+title: Free tiling textures pack
+author: Nobiax / yughues, recoloured by CryHam (Stunt Rally 3)
+licence: CC0 1.0
+source: https://opengameart.org/users/yughues
+changes: flattened, strongly desaturated and regraded, height derived (pasture layer; moss cushions on rocks and dead wood)
+
+file: art/src/props-cc/godot/3d/truck_town/town/materials/cement.webp
+title: Truck Town demo, cement
+author: Godot Engine contributors (godot-demo-projects)
+licence: MIT, art/src/props-cc/godot/LICENSE.md
+source: https://github.com/godotengine/godot-demo-projects
+changes: grain only; stains, wear and moss added (concrete)
+
+file: art/src/foliage/grasscards/grass3.png, grass15.png, grass18w.png
+title: Plants textures pack 01-04
+author: yughues, recoloured by CryHam (Stunt Rally 3)
+licence: CC0 1.0
+source: https://opengameart.org/users/yughues
+changes: cut out, regraded (herbs, seed panicles of tallgrass)
+
+file: art/src/foliage/grasscards/flower01.png
+title: Shrub Sorrel 01
+author: Rico Cilliers, Poly Haven
+licence: CC0 1.0
+source: https://polyhaven.com/a/shrub_sorrel_01
+changes: cut out, regraded (herbs)
+
+file: art/src/foliage/andes/fern.png, fern_n.png
+title: Fern pack
+author: yughues / Nobiax
+licence: CC-BY 3.0
+source: https://opengameart.org/content/fern-pack
+changes: two fronds cut out and regraded (fern a and c)
+
+file: art/src/foliage/tropical/palm_plant.png
+title: Palm plant
+author: yughues / Nobiax
+licence: CC-BY 3.0
+source: https://opengameart.org/content/palm-plant
+changes: one leaflet cut out, reshaped and tinted (oval dead leaves in the litter layer and litterbits, broad leaves in herbs)
+
+file: art/src/foliage/bark/oak_color_1k.jpg, oak_normal_1k.jpg, oak_ao_1k.jpg, willow_color_1k.jpg, willow_normal_1k.jpg
+title: Bark Brown 02 and Bark Willow 02 (Poly Haven), as shipped in @dgreenheck/ez-tree 1.1.0
+author: Poly Haven; package by Daniel Greenheck
+licence: CC0 1.0 (originals), MIT (package), art/src/licences/ez-tree
+source: https://polyhaven.com/a/bark_brown_02 , https://polyhaven.com/a/bark_willow_02 , https://github.com/dgreenheck/ez-tree
+changes: regraded, moss, lichen and bare wood added (deadwood)
+
+Props job (public/assets/props/*.glb): photographic sources
+All geometry was modelled for this project by script (art/props/*.py). Every texture was painted by script in numpy; the
+photographs below were used as grain, as base layers, or as cropped strips inside those painted sheets.
+
+file: art/src/props-cc/models/objects2/house_05.jpg
+title: House
+author: Mateusz Wolinski (icicles and snow version edited by rubberduck)
+licence: CC-BY 4.0
+source: https://sketchfab.com/3d-models/house-e70c4aebc911429ba9a894b38146892c
+changes: only a crop of the metal roof, quilted into new sheets, regraded and mixed with painted rust (corrugated roofing in houses.glb)
+
+file: art/src/props-cc/models/objects2/pier_poles.jpg, art/src/props-cc/models/objects2/pier_planks.jpg
+title: Modular Wooden Pier
+author: Rico Cilliers (Poly Haven)
+licence: CC0 1.0
+source: https://polyhaven.com/a/modular_wooden_pier
+changes: cropped strips, regraded, green moss reduced, painted over (wood in fence, poles, roadposts, houses, bridge_timber, farm, shrine, truck)
+
+file: art/src/props-cc/models/objects/wood_block.jpg
+title: Wood parts
+author: B65ISP
+licence: CC0 1.0
+source: https://www.blendswap.com/blends/architecture/wood-parts/
+changes: cropped, regraded (heavy beams)
+
+file: art/src/ground/dirt_aerial_02_diff_1k.jpg, rock_face_03_diff_1k.jpg, aerial_rocks_02_diff_1k.jpg
+title: Dirt Aerial 02, Rock Face 03, Aerial Rocks 02
+author: Poly Haven contributors
+licence: CC0 1.0
+source: https://polyhaven.com/a/dirt_aerial_02 , https://polyhaven.com/a/rock_face_03 , https://polyhaven.com/a/aerial_rocks_02
+changes: high-passed luminance used as fine grain; crops regraded for stones and earth
+
+file: art/src/ground/grass_rocky_d.jpg, ground_mud_d.jpg, moss_ground_d.jpg
+title: ground textures
+author: Nobiax / yughues, edited by CryHam
+licence: CC0 1.0
+source: Stunt Rally 3 texture set, see art/src/licences/stuntrally3/_terrain.txt
+changes: cropped and regraded (ditch bank, soil, moss patches)
+
+file: art/src/foliage/bark/oak_color_1k.jpg
+title: ez-tree oak bark
+author: Daniel Greenheck (ez-tree 1.1.0), Copyright (c) 2024
+licence: MIT (art/src/licences/ez-tree/LICENSE)
+source: https://github.com/dgreenheck/ez-tree
+changes: cropped, regraded (bark on logs and fire wood)
+
+file: art/src/foliage/andes/fern.png
+title: Fern pack
+author: Nobiax / yughues
+licence: CC-BY 3.0
+source: Stunt Rally 3 vegetation set, see art/src/licences/stuntrally3/_bush.txt
+changes: cropped, scaled to 256 px, regraded (ferns in the wall joints)
+
+file: art/src/asphalt/asphalt_02_diff_1k.jpg
+title: Traffic Cone (glTF sample model), ground texture "asphalt_02"
+author: Khronos glTF Sample Assets contributors; texture from Poly Haven
+licence: CC-BY 4.0 for the model files, CC0 1.0 for the Poly Haven parts (art/src/asphalt/LICENSE.md)
+source: https://github.com/KhronosGroup/glTF-Sample-Assets
+changes: cropped, regraded, painted over with dirt (deck of bridge_concrete)
+
+file: art/src/props-cc/godot/3d/truck_town/town/materials/cement.webp
+title: Godot demo projects, Truck Town
+author: Godot Engine contributors, Juan Linietsky, Ariel Manzur
+licence: MIT (art/src/props-cc/godot/LICENSE.md)
+source: https://github.com/godotengine/godot-demo-projects
+changes: high-passed luminance used as fine grain in the painted concrete
+
+TROPICAL VEGETATION (public/assets/veg: ceiba, caracoli, yarumo, sotobosque, palma, palmito, platano, heliconia, monstera, guadua, bejuco, matorral)
+
+All geometry, branching, atlases and impostors are original work, built by the scripts in art/tropical. No model below was used, only its photographic textures.
+Changes common to every texture: single leaves, fronds and bark patches cut out, cleaned, recoloured, laid out on new three-dimensional sprays and rendered into new atlases; new normal maps; converted to WebP.
+The source files reached this project through the media collection of the game Stunt Rally 3 (github.com/stuntrally/tracks3), whose credits lists name the authors below.
+
+File: jungle1_vines.png
+Title: Tree GN
+Author: TechArtBGN
+Licence: CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Source: https://sketchfab.com/3d-models/tree-gn-40da979cb23f492583ec89c4196cff4e
+
+File: jungle2_leaves.png, jungle2_leaves2.png
+Title: Chinese banyan (Ficus microcarpa)
+Author: Valery.Li
+Licence: CC-BY 4.0
+Source: https://sketchfab.com/3d-models/chinese-banyan-ficus-microcarpa-2a0dbcdf8f5d48f5ad79987c7a8170ce
+
+File: jungle3_leaves.png, jungle3_trunk.jpg
+Title: Jungle tree
+Author: rodrigo gelmi.com.br
+Licence: CC-BY 4.0
+Source: https://sketchfab.com/3d-models/jungle-tree-b760147faadf41eabb2bb6cb85274d8a
+
+File: jungle4_leaves.png
+Title: Mango tree
+Author: stealth86
+Licence: CC-BY 4.0
+Source: https://sketchfab.com/3d-models/mango-tree-4b186052228d43d8b3fbb63213677de8
+
+File: jungle5_ceiba_bark.jpg, jungle5_ceiba_bark_n.jpg
+Title: Ceiba pentandra tree
+Author: Valery.Li
+Licence: CC-BY 4.0
+Source: https://sketchfab.com/3d-models/ceiba-pentandra-tree-9142b8f06e384f1c9554c9b10da79d2a
+
+File: palm_coco3_bark.png
+Title: Coconut palm trees (free, low poly)
+Author: LordSamueliSolo, LadyLionStudios
+Licence: CC-BY 4.0
+Source: https://sketchfab.com/3d-models/coconut-palm-trees-free-low-poly-0e84a55ab79a44ecaa693675408aa252
+
+File: palm_date_leaf.png
+Title: Date palm
+Author: evolveduk
+Licence: CC-BY 4.0
+Source: https://sketchfab.com/3d-models/date-palm-11acf710e6c149daa8d6fb8cdc5d087f
+
+File: tropic_leaves.png
+Title: Tropical plant
+Author: adam127
+Licence: CC-BY 4.0
+Source: https://sketchfab.com/3d-models/tropical-plant-7365d3fc0eb148028c751364dd172952
+
+File: tropic_peacock.png
+Title: Tropcial peacock plant
+Author: The_Structure_World
+Licence: CC-BY 4.0
+Source: https://sketchfab.com/3d-models/tropcial-peacock-plant-4af286ea07c94254a3830de9a56dabbc
+
+File: palm_plant.png
+Title: Palm plant
+Author: yughues / Nobiax
+Licence: CC-BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+Source: https://opengameart.org/content/palm-plant
+
+File: fern.png, fern2.png
+Title: Fern pack
+Author: yughues / Nobiax
+Licence: CC-BY 3.0
+Source: https://opengameart.org/content/fern-pack
+
+File: bush11.png, bush12.png
+Title: Tropical shrubs
+Author: yughues / Nobiax
+Licence: CC0 1.0
+Source: https://opengameart.org/content/tropical-shrubs
+
+File: plant_tropical_m.png
+Title: Tropical plant 02
+Author: yughues / Nobiax
+Licence: CC0 1.0
+Source: https://opengameart.org/content/tropical-plant-02-0
+
+File: twig21g1.png, twig22g1.png, twig33g1.png
+Title: Branches textures pack 01-03 (recoloured by CryHam)
+Author: yughues
+Licence: CC0 1.0
+Source: https://opengameart.org/content/branches-textures-pack-01
+
+File: grass3.png, grass15.png
+Title: Plants textures pack 01-04 (recoloured by CryHam)
+Author: yughues
+Licence: CC0 1.0
+Source: https://opengameart.org/content/plants-textures-pack-01 (also -02, -03, -04)
+
+File: ash_color.png, oak_color_1k.jpg, oak_normal_1k.jpg, willow_color_1k.jpg, willow_normal_1k.jpg
+Title: bark textures of @dgreenheck/ez-tree 1.1.0 (from Poly Haven, according to its bark README)
+Author: Daniel Greenheck
+Licence: MIT (Copyright (c) 2024 Daniel Greenheck)
+Source: https://github.com/dgreenheck/ez-tree

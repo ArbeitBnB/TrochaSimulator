@@ -1,0 +1,391 @@
+{
+ "pasture": {
+  "variants": {
+   "a": {
+    "height": 0.164,
+    "radius": 0.206,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     88
+    ]
+   },
+   "b": {
+    "height": 0.25,
+    "radius": 0.218,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     84
+    ]
+   },
+   "c": {
+    "height": 0.109,
+    "radius": 0.235,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     88
+    ]
+   },
+   "d": {
+    "height": 0.192,
+    "radius": 0.228,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     88
+    ]
+   }
+  },
+  "kind": "grass",
+  "notes": "Kikuyu tufts for pasture and verges. Scatter densely (6 to 12 per square metre) with random yaw and scale 0.7 to 1.3 in clumps on the pasture layer."
+ },
+ "tallgrass": {
+  "variants": {
+   "a": {
+    "height": 0.827,
+    "radius": 0.516,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     132
+    ]
+   },
+   "b": {
+    "height": 0.893,
+    "radius": 0.603,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     138
+    ]
+   },
+   "c": {
+    "height": 0.641,
+    "radius": 0.471,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     132
+    ]
+   },
+   "d": {
+    "height": 0.805,
+    "radius": 0.565,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     138
+    ]
+   }
+  },
+  "kind": "grass",
+  "notes": "Seeding verge grass: ditch edges, fence lines, tropical pasture and the centre strip (scaled 0.4). Clump it."
+ },
+ "straw": {
+  "variants": {
+   "a": {
+    "height": 0.616,
+    "radius": 0.746,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     246
+    ]
+   },
+   "b": {
+    "height": 0.691,
+    "radius": 0.868,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     246
+    ]
+   },
+   "c": {
+    "height": 0.442,
+    "radius": 0.611,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     246
+    ]
+   }
+  },
+  "kind": "grass",
+  "notes": "Paramo tussock (Calamagrostis): high moor above about 3150 m, in loose groups 0.4 to 1 m apart on the straw layer; a few on dry cut lips."
+ },
+ "herbs": {
+  "variants": {
+   "a": {
+    "height": 0.135,
+    "radius": 0.217,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     152
+    ]
+   },
+   "b": {
+    "height": 0.222,
+    "radius": 0.238,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     214
+    ]
+   },
+   "c": {
+    "height": 0.25,
+    "radius": 0.337,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     72
+    ]
+   },
+   "d": {
+    "height": 0.154,
+    "radius": 0.314,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     160
+    ]
+   }
+  },
+  "kind": "herb",
+  "notes": "a sorrel and clover with pink flowers, b broad-leaved plantain and dock rosettes, c divided-leaf weed, d mixture. Verges, ditch joints, disturbed soil, house yards."
+ },
+ "fern": {
+  "variants": {
+   "a": {
+    "height": 0.7,
+    "radius": 1.267,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     360,
+     72
+    ]
+   },
+   "b": {
+    "height": 0.439,
+    "radius": 0.705,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     384,
+     78
+    ]
+   },
+   "c": {
+    "height": 0.469,
+    "radius": 0.851,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     384,
+     78
+    ]
+   },
+   "d": {
+    "height": 0.508,
+    "radius": 0.921,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     360,
+     72
+    ]
+   }
+  },
+  "kind": "herb",
+  "notes": "a and c broad triangular fronds (bracken or wood fern), b and d sword fern. Wet hollows, culvert mouths, cut banks, forest edge, gabions."
+ },
+ "litterbits": {
+  "variants": {
+   "a": {
+    "height": 0.034,
+    "radius": 0.431,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     44
+    ]
+   },
+   "b": {
+    "height": 0.037,
+    "radius": 0.41,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     46
+    ]
+   },
+   "c": {
+    "height": 0.032,
+    "radius": 0.432,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     42
+    ]
+   },
+   "d": {
+    "height": 0.032,
+    "radius": 0.422,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     40
+    ]
+   }
+  },
+  "kind": "herb",
+  "notes": "Flat scatter lying on the ground (no wind). a mixed, b oval tropical leaves, c lobed leaves and twigs, d twigs and pine needles. Align to the terrain normal, no shadow casting needed."
+ },
+ "pine": {
+  "variants": {
+   "a": {
+    "height": 15.42,
+    "radius": 3.96,
+    "trunk": 0.213,
+    "imp": {
+     "w": 8.696,
+     "h": 15.944,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     8852,
+     2400
+    ]
+   },
+   "b": {
+    "height": 18.91,
+    "radius": 4.42,
+    "trunk": 0.201,
+    "imp": {
+     "w": 10.056,
+     "h": 19.528,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     10006,
+     2869
+    ]
+   },
+   "c": {
+    "height": 21.8,
+    "radius": 4.66,
+    "trunk": 0.193,
+    "imp": {
+     "w": 11.003,
+     "h": 22.499,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     11129,
+     3300
+    ]
+   }
+  },
+  "kind": "tree",
+  "notes": "Pinus plantation tree (stands of 2 to 50 ha, 2.5 to 3.5 m apart in wobbly rows, needle litter below). a 15 m, b 19 m, c 22 m."
+ },
+ "deadwood": {
+  "variants": {
+   "a": {
+    "height": 0.446,
+    "radius": 1.454,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     666,
+     126
+    ]
+   },
+   "b": {
+    "height": 0.546,
+    "radius": 0.523,
+    "trunk": 0.3,
+    "imp": null,
+    "tris": [
+     570,
+     70
+    ]
+   },
+   "c": {
+    "height": 0.47,
+    "radius": 1.683,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     593,
+     92
+    ]
+   },
+   "d": {
+    "height": 0.167,
+    "radius": 0.831,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     300,
+     72
+    ]
+   }
+  },
+  "kind": "herb",
+  "notes": "a mossy log 2.7 m, b mossy stump, c fallen branch 3 m, d short mossy limb. Forest floor and forest edge, ditch heads, stream banks. Opaque, no wind; align to the ground. The stump stops a car (trunk 0.30)."
+ },
+ "sward": {
+  "variants": {
+   "a": {
+    "height": 0.385,
+    "radius": 1.2,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     4
+    ]
+   },
+   "b": {
+    "height": 0.385,
+    "radius": 1.2,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     4
+    ]
+   },
+   "c": {
+    "height": 0.385,
+    "radius": 1.2,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     4
+    ]
+   },
+   "d": {
+    "height": 0.385,
+    "radius": 1.2,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     4
+    ]
+   }
+  },
+  "kind": "grass",
+  "notes": "Distant grass: strips 2.4 m wide of many bunches; Flora joins fifteen to a disc of 4.5 m and draws them where the single tufts end."
+ }
+}
