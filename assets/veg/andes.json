@@ -1,1 +1,468 @@
-{"helecho":{"kind":"shrub","notes":"Tree ferns in gullies, wet hollows and at the foot of cut banks, under or beside encenillo.","variants":{"a":{"height":3.06,"radius":1.74,"trunk":0.09,"imp":null,"tris":[1352,260]},"b":{"height":4.71,"radius":1.96,"trunk":0.09,"imp":null,"tris":[1598,292]},"c":{"height":2.46,"radius":1.47,"trunk":0.09,"imp":null,"tris":[1182,224]}}},"encenillo":{"kind":"tree","notes":"Cloud-forest remnants in gullies and on steep slopes. a, b inside the forest; c, d keep branches to the ground: use them along every forest edge.","variants":{"a":{"height":9.46,"radius":4.22,"trunk":0.19,"imp":{"w":10.638,"h":9.777,"views":8,"cols":4,"elev":-4.0},"tris":[10782,3342]},"b":{"height":12.79,"radius":4.62,"trunk":0.21,"imp":{"w":11.225,"h":13.308,"views":8,"cols":4,"elev":-4.0},"tris":[10364,3162]},"c":{"height":8.28,"radius":2.92,"trunk":0.09,"imp":{"w":7.947,"h":8.536,"views":8,"cols":4,"elev":-4.0},"tris":[10448,3416]},"d":{"height":10.86,"radius":3.5,"trunk":0.18,"imp":{"w":9.403,"h":11.211,"views":8,"cols":4,"elev":-4.0},"tris":[11220,3434]}}},"aliso":{"kind":"tree","notes":"Alder along streams, wet hollows, hedgerows and road banks; loose groups.","variants":{"a":{"height":10.38,"radius":2.57,"trunk":0.14,"imp":{"w":7.17,"h":10.692,"views":8,"cols":4,"elev":-4.0},"tris":[5792,2696]},"b":{"height":12.65,"radius":3.18,"trunk":0.17,"imp":{"w":8.285,"h":13.039,"views":8,"cols":4,"elev":-4.0},"tris":[7080,3174]},"c":{"height":8.69,"radius":2.77,"trunk":0.12,"imp":{"w":7.179,"h":9.097,"views":8,"cols":4,"elev":-4.0},"tris":[4744,2360]}}},"eucalipto":{"kind":"tree","notes":"Rows along the road (2-3 m apart, slightly irregular), windbreaks and small plantations.","variants":{"a":{"height":20.86,"radius":2.98,"trunk":0.22,"imp":{"w":8.031,"h":21.453,"views":8,"cols":4,"elev":-4.0},"tris":[7070,2882]},"b":{"height":25.35,"radius":5.17,"trunk":0.27,"imp":{"w":12.513,"h":26.067,"views":8,"cols":4,"elev":-4.0},"tris":[8482,3258]},"c":{"height":17.65,"radius":3.81,"trunk":0.17,"imp":{"w":9.223,"h":18.238,"views":8,"cols":4,"elev":-4.0},"tris":[5920,2394]}}},"frailejon":{"kind":"shrub","notes":"High wet pasture and paramo above 3200 m: loose groups of mixed size, never rows.","variants":{"a":{"height":0.54,"radius":0.57,"trunk":0,"imp":null,"tris":[1368,282]},"b":{"height":1.54,"radius":0.58,"trunk":0,"imp":null,"tris":[1452,300]},"c":{"height":2.21,"radius":0.64,"trunk":0.11,"imp":null,"tris":[1504,304]}}},"arbusto":{"kind":"shrub","notes":"Mantle of shrubs in front of the forest edge, hedgerows, fence lines, cut banks. b has yellow flowers, c purple ones.","variants":{"a":{"height":2.66,"radius":1.18,"trunk":0,"imp":null,"tris":[1582,342]},"b":{"height":1.59,"radius":0.93,"trunk":0,"imp":null,"tris":[1368,292]},"c":{"height":2.89,"radius":1.21,"trunk":0,"imp":null,"tris":[1592,348]},"d":{"height":2.01,"radius":1.17,"trunk":0,"imp":null,"tris":[1432,304]}}},"chusque":{"kind":"shrub","notes":"Arching bamboo thickets in forest gaps, along streams and hanging over cut banks; c leans towards its front (+Z in glTF): put it on top of a cut with the front to the road.","variants":{"a":{"height":2.4,"radius":1.68,"trunk":0,"imp":null,"tris":[1396,340]},"b":{"height":3.31,"radius":2.23,"trunk":0,"imp":null,"tris":[1572,340]},"c":{"height":2.42,"radius":1.53,"trunk":0,"imp":null,"tris":[1372,336]}}},"zarza":{"kind":"shrub","notes":"Bramble mounds along ditches, fences and the foot of the forest edge; c spills over a bank: its front (+Z in glTF) hangs 1 m below its origin, place it on the lip of a cut or a wall.","variants":{"a":{"height":1.01,"radius":1.25,"trunk":0,"imp":null,"tris":[1116,254]},"b":{"height":1.33,"radius":1.19,"trunk":0,"imp":null,"tris":[1308,308]},"c":{"height":0.89,"radius":1.37,"trunk":0,"imp":null,"tris":[1344,254]}}},"agave":{"kind":"shrub","notes":"Fique along field boundaries, dry banks and house yards.","variants":{"a":{"height":1.0,"radius":1.12,"trunk":0.15,"imp":null,"tris":[1124,166]},"b":{"height":1.43,"radius":1.45,"trunk":0.15,"imp":null,"tris":[1404,200]}}},"bromelia":{"kind":"herb","notes":"Epiphyte: attach with +Y along the outward normal of trunks and limbs, also on rocks and cut banks. Origin at the leaf bases.","variants":{"a":{"height":0.25,"radius":0.37,"trunk":0,"imp":null,"tris":[196]},"b":{"height":0.19,"radius":0.25,"trunk":0,"imp":null,"tris":[196]}}}}
+{
+ "helecho": {
+  "kind": "shrub",
+  "notes": "Tree ferns in gullies, wet hollows and at the foot of cut banks, under or beside encenillo.",
+  "variants": {
+   "a": {
+    "height": 3.06,
+    "radius": 1.74,
+    "trunk": 0.09,
+    "imp": null,
+    "tris": [
+     1352,
+     260
+    ]
+   },
+   "b": {
+    "height": 4.71,
+    "radius": 1.96,
+    "trunk": 0.09,
+    "imp": null,
+    "tris": [
+     1598,
+     292
+    ]
+   },
+   "c": {
+    "height": 2.46,
+    "radius": 1.47,
+    "trunk": 0.09,
+    "imp": null,
+    "tris": [
+     1182,
+     224
+    ]
+   }
+  }
+ },
+ "encenillo": {
+  "kind": "tree",
+  "notes": "Cloud-forest remnants in gullies and on steep slopes. a, b inside the forest; c, d keep branches to the ground: use them along every forest edge.",
+  "variants": {
+   "a": {
+    "height": 9.51,
+    "radius": 4.11,
+    "trunk": 0.19,
+    "imp": {
+     "w": 10.669,
+     "h": 9.85,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     10702,
+     3310
+    ]
+   },
+   "b": {
+    "height": 12.9,
+    "radius": 4.53,
+    "trunk": 0.21,
+    "imp": {
+     "w": 11.368,
+     "h": 13.433,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     10342,
+     3154
+    ]
+   },
+   "c": {
+    "height": 8.14,
+    "radius": 2.9,
+    "trunk": 0.09,
+    "imp": {
+     "w": 8.102,
+     "h": 8.394,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     10496,
+     3436
+    ]
+   },
+   "d": {
+    "height": 11.05,
+    "radius": 3.53,
+    "trunk": 0.18,
+    "imp": {
+     "w": 9.943,
+     "h": 11.388,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     11306,
+     3468
+    ]
+   }
+  }
+ },
+ "aliso": {
+  "kind": "tree",
+  "notes": "Alder along streams, wet hollows, hedgerows and road banks; loose groups.",
+  "variants": {
+   "a": {
+    "height": 10.39,
+    "radius": 2.49,
+    "trunk": 0.14,
+    "imp": {
+     "w": 7.131,
+     "h": 10.709,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     6452,
+     3068
+    ]
+   },
+   "b": {
+    "height": 12.69,
+    "radius": 3.14,
+    "trunk": 0.17,
+    "imp": {
+     "w": 8.526,
+     "h": 13.056,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     7482,
+     3400
+    ]
+   },
+   "c": {
+    "height": 8.98,
+    "radius": 2.72,
+    "trunk": 0.12,
+    "imp": {
+     "w": 7.011,
+     "h": 9.365,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     5334,
+     2690
+    ]
+   }
+  }
+ },
+ "eucalipto": {
+  "kind": "tree",
+  "notes": "Rows along the road (2-3 m apart, slightly irregular), windbreaks and small plantations.",
+  "variants": {
+   "a": {
+    "height": 23.95,
+    "radius": 3.52,
+    "trunk": 0.29,
+    "imp": {
+     "w": 9.6,
+     "h": 24.691,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     8294,
+     3270
+    ]
+   },
+   "b": {
+    "height": 20.28,
+    "radius": 2.65,
+    "trunk": 0.2,
+    "imp": {
+     "w": 7.065,
+     "h": 20.874,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     7524,
+     3070
+    ]
+   },
+   "c": {
+    "height": 12.91,
+    "radius": 2.07,
+    "trunk": 0.1,
+    "imp": {
+     "w": 5.688,
+     "h": 13.299,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     5308,
+     2324
+    ]
+   },
+   "d": {
+    "height": 16.53,
+    "radius": 4.37,
+    "trunk": 0.11,
+    "imp": {
+     "w": 11.204,
+     "h": 17.188,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     7488,
+     3178
+    ]
+   },
+   "e": {
+    "height": 22.71,
+    "radius": 2.86,
+    "trunk": 0.18,
+    "imp": {
+     "w": 8.361,
+     "h": 23.38,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     5780,
+     2304
+    ]
+   },
+   "f": {
+    "height": 18.68,
+    "radius": 4.69,
+    "trunk": 0.27,
+    "imp": {
+     "w": 12.279,
+     "h": 19.326,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0
+    },
+    "tris": [
+     8556,
+     3574
+    ]
+   }
+  }
+ },
+ "frailejon": {
+  "kind": "shrub",
+  "notes": "High wet pasture and paramo above 3200 m: loose groups of mixed size, never rows.",
+  "variants": {
+   "a": {
+    "height": 0.54,
+    "radius": 0.57,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     1368,
+     282
+    ]
+   },
+   "b": {
+    "height": 1.54,
+    "radius": 0.58,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     1452,
+     300
+    ]
+   },
+   "c": {
+    "height": 2.21,
+    "radius": 0.64,
+    "trunk": 0.11,
+    "imp": null,
+    "tris": [
+     1504,
+     304
+    ]
+   }
+  }
+ },
+ "arbusto": {
+  "kind": "shrub",
+  "notes": "Mantle of shrubs in front of the forest edge, hedgerows, fence lines, cut banks. b has yellow flowers, c purple ones.",
+  "variants": {
+   "a": {
+    "height": 2.66,
+    "radius": 1.18,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     1582,
+     342
+    ]
+   },
+   "b": {
+    "height": 1.59,
+    "radius": 0.93,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     1368,
+     292
+    ]
+   },
+   "c": {
+    "height": 2.89,
+    "radius": 1.21,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     1592,
+     348
+    ]
+   },
+   "d": {
+    "height": 2.01,
+    "radius": 1.17,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     1432,
+     304
+    ]
+   }
+  }
+ },
+ "chusque": {
+  "kind": "shrub",
+  "notes": "Arching bamboo thickets in forest gaps, along streams and hanging over cut banks; c leans towards its front (+Z in glTF): put it on top of a cut with the front to the road.",
+  "variants": {
+   "a": {
+    "height": 2.4,
+    "radius": 1.68,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     1396,
+     340
+    ]
+   },
+   "b": {
+    "height": 3.31,
+    "radius": 2.23,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     1572,
+     340
+    ]
+   },
+   "c": {
+    "height": 2.42,
+    "radius": 1.53,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     1372,
+     336
+    ]
+   }
+  }
+ },
+ "zarza": {
+  "kind": "shrub",
+  "notes": "Bramble mounds along ditches, fences and the foot of the forest edge; c spills over a bank: its front (+Z in glTF) hangs 1 m below its origin, place it on the lip of a cut or a wall.",
+  "variants": {
+   "a": {
+    "height": 1.01,
+    "radius": 1.25,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     1116,
+     254
+    ]
+   },
+   "b": {
+    "height": 1.33,
+    "radius": 1.19,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     1308,
+     308
+    ]
+   },
+   "c": {
+    "height": 0.89,
+    "radius": 1.37,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     1344,
+     254
+    ]
+   }
+  }
+ },
+ "agave": {
+  "kind": "shrub",
+  "notes": "Fique along field boundaries, dry banks and house yards.",
+  "variants": {
+   "a": {
+    "height": 1.0,
+    "radius": 1.12,
+    "trunk": 0.15,
+    "imp": null,
+    "tris": [
+     1124,
+     166
+    ]
+   },
+   "b": {
+    "height": 1.43,
+    "radius": 1.45,
+    "trunk": 0.15,
+    "imp": null,
+    "tris": [
+     1404,
+     200
+    ]
+   }
+  }
+ },
+ "bromelia": {
+  "kind": "herb",
+  "notes": "Epiphyte: attach with +Y along the outward normal of trunks and limbs, also on rocks and cut banks. Origin at the leaf bases.",
+  "variants": {
+   "a": {
+    "height": 0.25,
+    "radius": 0.37,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     196
+    ]
+   },
+   "b": {
+    "height": 0.19,
+    "radius": 0.25,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     196
+    ]
+   }
+  }
+ }
+}
