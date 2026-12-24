@@ -1,0 +1,2079 @@
+{
+"c01": {
+"w": 8.0,
+"d": 11.0,
+"h": 10.0,
+"floors": 3,
+"use": "shop",
+"corner": true,
+"streets": [
+"local",
+"collector",
+"avenue"
+],
+"weight": 1.3,
+"tintA": [
+"#e8d6a8",
+"#d98f4e",
+"#a7c4b5",
+"#e9e3d4",
+"#c86d55",
+"#e4dcc9",
+"#d9d3c5"
+],
+"tintB": [
+"#23302b",
+"#1d1d1f",
+"#5b2a22",
+"#e8e6df",
+"#2c4560",
+"#6b6f70"
+],
+"tintC": [
+"#8a3a2a",
+"#f1ecdf",
+"#35607a"
+],
+"note": "corner bakery: cut corner with the door, upper floors square above it, awnings",
+"trades": [
+1,
+0,
+4,
+2
+],
+"shops": [
+[
+-3.25,
+1.75
+]
+],
+"tris": {
+"L0": 8724,
+"L2": 44,
+"S": 98,
+"L1": 1735
+},
+"box": [
+-4.0,
+-1.5,
+-11.0,
+5.36,
+10.77,
+1.2
+],
+"cut": true
+},
+"c02": {
+"w": 10.0,
+"d": 12.0,
+"h": 7.3,
+"floors": 2,
+"use": "shop",
+"corner": true,
+"streets": [
+"local",
+"collector"
+],
+"weight": 1.2,
+"tintA": [
+"#ffffff"
+],
+"tintB": [
+"#2f4f46",
+"#e8e5dc",
+"#6a2c22",
+"#33557a"
+],
+"tintC": [
+"#efe9da",
+"#d4a24a",
+"#b2432f"
+],
+"note": "corner shop of a brick estate: two gates to two streets, tiled hip roof, balcony over the corner",
+"trades": [
+0,
+13,
+7,
+8,
+3
+],
+"garage": [
+[
+-4.6,
+-2.0
+]
+],
+"shops": [
+[
+1.0,
+4.4
+]
+],
+"doors": [
+[
+-1.58,
+-0.63
+]
+],
+"tris": {
+"L0": 11987,
+"L2": 14,
+"S": 56,
+"L1": 1526
+},
+"box": [
+-5.0,
+-1.5,
+-12.0,
+5.85,
+6.67,
+0.85
+],
+"cut": true
+},
+"c03": {
+"w": 9.0,
+"d": 12.0,
+"h": 13.4,
+"floors": 4,
+"use": "shop",
+"corner": true,
+"streets": [
+"local",
+"collector",
+"avenue"
+],
+"weight": 1.0,
+"tintA": [
+"#e4dcc8",
+"#c6cfcb",
+"#d8b07a",
+"#b9785a",
+"#e4dcc9",
+"#d9d3c5"
+],
+"tintB": [
+"#d9d9d4",
+"#2a2c2e"
+],
+"tintC": [
+"#a8482f",
+"#54646c",
+"#e9e3d3"
+],
+"note": "four floors with a cut corner all the way up, long window bands, brick parapets under them",
+"trades": [
+2,
+3,
+9,
+10,
+1,
+4
+],
+"shops": [
+[
+-2.65,
+0.55
+],
+[
+1.0,
+2.7
+]
+],
+"doors": [
+[
+-4.2,
+-3.2
+]
+],
+"tris": {
+"L0": 10518,
+"L2": 30,
+"S": 38,
+"L1": 2433
+},
+"box": [
+-4.5,
+-1.5,
+-12.04,
+5.82,
+13.45,
+1.18
+],
+"cut": false
+},
+"c04": {
+"w": 12.0,
+"d": 14.0,
+"h": 9.8,
+"floors": 3,
+"use": "shop",
+"corner": true,
+"streets": [
+"collector",
+"avenue",
+"local"
+],
+"weight": 0.8,
+"tintA": [
+"#e9e4d6",
+"#d6a45c",
+"#c7d2cd",
+"#b8573d",
+"#e4dcc9",
+"#d9d3c5"
+],
+"tintB": [
+"#2e6b45",
+"#b4372b",
+"#2f5f8a",
+"#45484a"
+],
+"tintC": [
+"#2e6b45",
+"#b4372b",
+"#2f5f8a",
+"#d99a2a"
+],
+"note": "neighbourhood supermarket: glazed ground floor, coloured fascia round the corner, flats with alternating windows above",
+"trades": [
+1,
+7,
+4,
+3,
+2,
+9
+],
+"shops": [
+[
+-5.6,
+-3.0
+],
+[
+-2.7,
+-0.1
+],
+[
+0.5,
+5.5
+]
+],
+"tris": {
+"L0": 10602,
+"L2": 30,
+"S": 38,
+"L1": 2438
+},
+"box": [
+-6.0,
+-1.5,
+-14.0,
+6.61,
+11.42,
+0.62
+],
+"cut": false
+},
+"c05": {
+"w": 8.0,
+"d": 12.0,
+"h": 6.8,
+"floors": 2,
+"use": "shop",
+"corner": true,
+"streets": [
+"local",
+"collector"
+],
+"weight": 0.6,
+"tintA": [
+"#efe7d2",
+"#d6a94f",
+"#8fb4b0",
+"#cf8a72",
+"#e4dcc9",
+"#d9d3c5"
+],
+"tintB": [
+"#4c2c1e",
+"#203f39",
+"#22344d"
+],
+"tintC": [
+"#7a2f27",
+"#2e5a58",
+"#6a675f"
+],
+"note": "old corner house: thick plaster, tall doors to both streets, wooden corner balcony, clay hip roof",
+"trades": [
+0,
+4,
+5,
+13
+],
+"doors": [
+[
+-3.38,
+-2.22
+]
+],
+"tris": {
+"L0": 9328,
+"L2": 14,
+"S": 94,
+"L1": 1538
+},
+"box": [
+-4.0,
+-1.5,
+-12.0,
+4.95,
+7.17,
+0.95
+],
+"cut": true
+},
+"c06": {
+"w": 10.0,
+"d": 13.0,
+"h": 15.6,
+"floors": 5,
+"use": "shop",
+"corner": true,
+"streets": [
+"collector",
+"avenue",
+"local"
+],
+"weight": 0.7,
+"tintA": [
+"#ffffff"
+],
+"tintB": [
+"#2a2b2d",
+"#e5e2d9"
+],
+"tintC": [
+"#e6dfcc",
+"#c8b48a"
+],
+"note": "brown brick, five floors, corner with windows meeting at the edge, white slab edges, shops",
+"trades": [
+2,
+15,
+10,
+4,
+14
+],
+"shops": [
+[
+-2.7,
+0.9
+],
+[
+1.6,
+4.6
+]
+],
+"doors": [
+[
+-4.55,
+-3.25
+]
+],
+"tris": {
+"L0": 13433,
+"L2": 44,
+"S": 76,
+"L1": 3023
+},
+"box": [
+-5.0,
+-1.5,
+-13.0,
+5.85,
+16.17,
+1.16
+],
+"cut": true
+},
+"c07": {
+"w": 11.0,
+"d": 12.0,
+"h": 11.0,
+"floors": 3,
+"use": "shop",
+"corner": true,
+"streets": [
+"local",
+"collector"
+],
+"weight": 1.1,
+"tintA": [
+"#5f8fa6",
+"#d58b3b",
+"#c9c3b2",
+"#8fae7c",
+"#c9604a",
+"#e4dcc9",
+"#d9d3c5"
+],
+"tintB": [
+"#23302b",
+"#1d1d1f",
+"#5b2a22",
+"#e8e6df",
+"#2c4560",
+"#6b6f70"
+],
+"tintC": [
+"#efe9da",
+"#34566e",
+"#8a3528"
+],
+"note": "corner still growing: painted plaster below, raw hollow brick above with bars, two shops, terrace with washing",
+"trades": [
+3,
+12,
+0,
+7,
+11,
+5
+],
+"garage": [
+[
+-5.15,
+-2.65
+]
+],
+"shops": [
+[
+-0.8,
+1.8
+],
+[
+2.35,
+5.05
+]
+],
+"doors": [
+[
+-2.35,
+-1.45
+]
+],
+"tris": {
+"L0": 10385,
+"L2": 38,
+"S": 128,
+"L1": 2045
+},
+"box": [
+-5.5,
+-1.5,
+-12.0,
+6.6,
+10.83,
+1.22
+],
+"cut": true
+},
+"c08": {
+"w": 9.0,
+"d": 11.0,
+"h": 9.8,
+"floors": 3,
+"use": "shop",
+"corner": true,
+"streets": [
+"local",
+"collector",
+"avenue"
+],
+"weight": 0.6,
+"tintA": [
+"#ece4d0",
+"#9fb9b3",
+"#d9a27a",
+"#c8c9c0",
+"#e2c877",
+"#e4dcc9",
+"#d9d3c5"
+],
+"tintB": [
+"#23282a",
+"#7a3426",
+"#e8e5dc"
+],
+"tintC": [
+"#6d2f28",
+"#33565a",
+"#8b8a82",
+"#f2eee3"
+],
+"note": "corner of the 1950s rounded off, thin slabs as eyebrows over the window bands, steel windows, terrazzo foot",
+"trades": [
+2,
+9,
+15,
+1,
+6
+],
+"shops": [
+[
+-2.6,
+0.2
+]
+],
+"doors": [
+[
+-4.1,
+-3.1
+]
+],
+"tris": {
+"L0": 7609,
+"L2": 40,
+"S": 76,
+"L1": 2151
+},
+"box": [
+-4.5,
+-1.5,
+-11.0,
+5.25,
+11.9,
+0.75
+],
+"cut": false
+},
+"c09": {
+"w": 8.0,
+"d": 11.0,
+"h": 6.9,
+"floors": 2,
+"use": "shop",
+"corner": true,
+"streets": [
+"local",
+"collector",
+"avenue"
+],
+"weight": 1.0,
+"tintA": [
+"#e2bd3e",
+"#eab98c",
+"#8fbf9f",
+"#e8e0c8",
+"#c9d2d4",
+"#e4dcc9",
+"#d9d3c5"
+],
+"tintB": [
+"#a8302a",
+"#26508c",
+"#3a2a24",
+"#2c4a3c"
+],
+"tintC": [
+"#b5382c",
+"#2f4f8f",
+"#a5583a",
+"#55705f",
+"#7d6a55"
+],
+"note": "after photos B02 and C01: two storeys with a cut corner, solid balcony band all the way round, shutters below, painted brick above",
+"trades": [
+0,
+13,
+4,
+8,
+7,
+3
+],
+"shops": [
+[
+-1.8,
+1.4
+]
+],
+"doors": [
+[
+-3.82,
+-2.87
+]
+],
+"tris": {
+"L0": 8121,
+"L2": 30,
+"S": 38,
+"L1": 1865
+},
+"box": [
+-4.02,
+-1.5,
+-11.01,
+4.65,
+8.48,
+0.69
+],
+"cut": true
+},
+"h01": {
+"w": 6.0,
+"d": 12.0,
+"h": 7.4,
+"floors": 2,
+"use": "house",
+"corner": false,
+"streets": [
+"local",
+"collector"
+],
+"weight": 1.2,
+"tintA": [
+"#ffffff"
+],
+"tintB": [
+"#e9e7e0",
+"#2f3a34",
+"#6a3024",
+"#3b4e63"
+],
+"tintC": [
+"#e9e4d6",
+"#c8c2b2",
+"#8a3b2a"
+],
+"note": "row house of a 1970s housing estate: facing brick, garage and door side by side, bulging grille, clay eave",
+"garage": [
+[
+-2.65,
+0.25
+]
+],
+"doors": [
+[
+1.06,
+2.04
+]
+],
+"tris": {
+"L0": 6807,
+"L2": 28,
+"S": 50,
+"L1": 542
+},
+"box": [
+-3.0,
+-1.5,
+-12.2,
+3.06,
+7.53,
+0.6
+],
+"cut": true
+},
+"h02": {
+"w": 6.0,
+"d": 12.0,
+"h": 9.6,
+"floors": 3,
+"use": "shop",
+"corner": false,
+"streets": [
+"local",
+"collector"
+],
+"weight": 1.2,
+"tintA": [
+"#4f9a94",
+"#d88c3a",
+"#7fa8c9",
+"#c7584a",
+"#e6cf7a",
+"#8dbb7a",
+"#e4dcc9",
+"#d9d3c5"
+],
+"tintB": [
+"#23302b",
+"#1d1d1f",
+"#5b2a22",
+"#e8e6df",
+"#2c4560",
+"#6b6f70"
+],
+"tintC": [
+"#f1ece0",
+"#efe3c4"
+],
+"note": "painted plaster, upper floors pushed out over the pavement, one shop, curly iron balcony",
+"trades": [
+0,
+5,
+6,
+10,
+11,
+13
+],
+"shops": [
+[
+-2.55,
+0.65
+]
+],
+"doors": [
+[
+1.48,
+2.42
+]
+],
+"tris": {
+"L0": 6429,
+"L2": 28,
+"S": 38,
+"L1": 1187
+},
+"box": [
+-3.0,
+-1.5,
+-12.0,
+3.0,
+10.39,
+1.21
+],
+"cut": true
+},
+"h03": {
+"w": 6.0,
+"d": 12.0,
+"h": 10.2,
+"floors": 3,
+"use": "house",
+"corner": false,
+"streets": [
+"local",
+"collector"
+],
+"weight": 0.9,
+"tintA": [
+"#7a2f2a",
+"#e7e2d3",
+"#3f6f6a",
+"#caa56a",
+"#9fb7c4",
+"#e4dcc9",
+"#d9d3c5"
+],
+"tintB": [
+"#d8d4c8",
+"#2b2b2b",
+"#8a8f92"
+],
+"tintC": [
+"#d9d5c8"
+],
+"note": "whole front in glazed tiles, bay window over the garage",
+"garage": [
+[
+-2.45,
+0.55
+]
+],
+"doors": [
+[
+1.45,
+2.45
+]
+],
+"tris": {
+"L0": 4809,
+"L2": 20,
+"S": 26,
+"L1": 870
+},
+"box": [
+-3.0,
+-1.5,
+-12.0,
+3.0,
+10.73,
+0.65
+],
+"cut": true
+},
+"h04": {
+"w": 6.0,
+"d": 13.0,
+"h": 12.4,
+"floors": 4,
+"use": "shop",
+"corner": false,
+"streets": [
+"local",
+"collector"
+],
+"weight": 1.1,
+"tintA": [
+"#e6e0cf",
+"#d5c49a"
+],
+"tintB": [
+"#23302b",
+"#1d1d1f",
+"#5b2a22",
+"#e8e6df",
+"#2c4560",
+"#6b6f70"
+],
+"tintC": [
+"#c9c4b6",
+"#b7483a",
+"#3e6d8c"
+],
+"note": "grown floor by floor: brick with visible slabs, the last storey still raw hollow brick with bars standing up",
+"trades": [
+0,
+7,
+10,
+12,
+13,
+6
+],
+"shops": [
+[
+-2.7,
+-0.4
+],
+[
+0.05,
+1.65
+]
+],
+"doors": [
+[
+1.9,
+2.8
+]
+],
+"tris": {
+"L0": 6154,
+"L2": 26,
+"S": 50,
+"L1": 1456
+},
+"box": [
+-3.0,
+-1.5,
+-13.0,
+3.0,
+12.25,
+1.05
+],
+"cut": false
+},
+"h05": {
+"w": 8.0,
+"d": 13.0,
+"h": 5.2,
+"floors": 1,
+"use": "house",
+"corner": false,
+"streets": [
+"local",
+"collector"
+],
+"weight": 0.6,
+"tintA": [
+"#f0ead8",
+"#d7b25c",
+"#9cc0b8",
+"#d9a08c",
+"#b8c6cf",
+"#e4dcc9",
+"#d9d3c5"
+],
+"tintB": [
+"#5a3322",
+"#24433a",
+"#20324a"
+],
+"tintC": [
+"#7b3028",
+"#2f5b57",
+"#8d8a80",
+"#4a4038"
+],
+"note": "old single-storey house of the 1940s: thick plaster, tall windows with turned bars, painted plinth, clay roof",
+"doors": [
+[
+-0.9,
+0.4
+]
+],
+"tris": {
+"L0": 8327,
+"L2": 36,
+"S": 50,
+"L1": 586
+},
+"box": [
+-4.0,
+-1.5,
+-13.2,
+4.0,
+5.68,
+0.8
+],
+"cut": true
+},
+"h06": {
+"w": 7.0,
+"d": 12.0,
+"h": 10.7,
+"floors": 3,
+"use": "house",
+"corner": false,
+"streets": [
+"local",
+"collector"
+],
+"weight": 1.3,
+"tintA": [
+"#ffffff"
+],
+"tintB": [
+"#f0eee8",
+"#2b2b2d",
+"#39504a"
+],
+"tintC": [
+"#efeade",
+"#d6c7a0"
+],
+"note": "facing brick, pushed-out upper floors with two windows each, white slab bands, washing on the terrace",
+"garage": [
+[
+-3.1,
+0.0
+]
+],
+"doors": [
+[
+2.0,
+3.0
+]
+],
+"tris": {
+"L0": 6920,
+"L2": 34,
+"S": 68,
+"L1": 1280
+},
+"box": [
+-3.5,
+-1.5,
+-12.0,
+3.5,
+10.46,
+1.16
+],
+"cut": true
+},
+"h07": {
+"w": 7.0,
+"d": 12.0,
+"h": 9.4,
+"floors": 3,
+"use": "house",
+"corner": false,
+"streets": [
+"local",
+"collector"
+],
+"weight": 1.0,
+"tintA": [
+"#ecd9a0",
+"#cfe0d4",
+"#e9b98f",
+"#c4b6d6",
+"#e8e3d6",
+"#a9c7d9",
+"#e4dcc9",
+"#d9d3c5"
+],
+"tintB": [
+"#7a4a2c",
+"#2d2d2f",
+"#f0eee6"
+],
+"tintC": [
+"#a5452f",
+"#f4f0e4",
+"#4c7a6e",
+"#c98a3a"
+],
+"note": "two-tone plaster with balustrade balcony of cast balusters and arched openings",
+"garage": [
+[
+-3.05,
+-0.15
+]
+],
+"doors": [
+[
+1.2,
+2.3
+]
+],
+"tris": {
+"L0": 7730,
+"L2": 12,
+"S": 10,
+"L1": 1109
+},
+"box": [
+-3.5,
+-1.5,
+-12.0,
+3.5,
+9.15,
+1.22
+],
+"cut": true
+},
+"h08": {
+"w": 7.0,
+"d": 14.0,
+"h": 7.6,
+"floors": 2,
+"use": "house",
+"corner": false,
+"streets": [
+"local",
+"collector"
+],
+"weight": 1.1,
+"tintA": [
+"#ece4cf",
+"#d8c08a",
+"#b7cdbd",
+"#dfa98d",
+"#e4dcc9",
+"#d9d3c5"
+],
+"tintB": [
+"#f1efe8",
+"#1f2a26",
+"#4d2a20"
+],
+"tintC": [
+"#d5cdb9",
+"#8a3a2a",
+"#ffffff"
+],
+"note": "front garden closed with a high grille and a light roof over the car, house set back behind it",
+"solid": [
+[
+-3.5,
+3.5,
+-14,
+-2.8
+]
+],
+"garage": [
+[
+-3.0,
+0.0
+]
+],
+"doors": [
+[
+0.7,
+1.7
+]
+],
+"tris": {
+"L0": 8808,
+"L2": 36,
+"S": 78,
+"L1": 1042
+},
+"box": [
+-3.5,
+-1.5,
+-14.1,
+3.52,
+7.24,
+0.04
+],
+"cut": true
+},
+"h09": {
+"w": 8.0,
+"d": 12.0,
+"h": 10.2,
+"floors": 3,
+"use": "shop",
+"corner": false,
+"streets": [
+"local",
+"collector"
+],
+"weight": 1.2,
+"tintA": [
+"#e8dcc0",
+"#c96f4a",
+"#93b7b0",
+"#d8b04a",
+"#a3b28c",
+"#e4dcc9",
+"#d9d3c5"
+],
+"tintB": [
+"#23302b",
+"#1d1d1f",
+"#5b2a22",
+"#e8e6df",
+"#2c4560",
+"#6b6f70"
+],
+"tintC": [
+"#b23a2e",
+"#2f5f8a",
+"#2f7a4f",
+"#e0a526",
+"#efeadd"
+],
+"note": "two shops with a painted band and shutters, dwelling door in the middle, wide windows above",
+"trades": [
+0,
+1,
+2,
+3,
+5,
+6,
+8,
+9,
+10,
+12
+],
+"shops": [
+[
+-3.75,
+-0.85
+],
+[
+0.85,
+3.75
+]
+],
+"doors": [
+[
+-0.47,
+0.47
+]
+],
+"tris": {
+"L0": 7506,
+"L2": 28,
+"S": 54,
+"L1": 1392
+},
+"box": [
+-4.0,
+-1.5,
+-12.0,
+4.0,
+11.08,
+1.02
+],
+"cut": true
+},
+"h10": {
+"w": 8.0,
+"d": 13.0,
+"h": 11.6,
+"floors": 4,
+"use": "house",
+"corner": false,
+"streets": [
+"local",
+"collector",
+"avenue"
+],
+"weight": 0.9,
+"tintA": [
+"#ffffff"
+],
+"tintB": [
+"#2a2a2c",
+"#efece4",
+"#5d3a28"
+],
+"tintC": [
+"#e7e0cd",
+"#cbb98e"
+],
+"note": "brown brick with a stack of bay windows on one side and small windows of the stairs on the other",
+"garage": [
+[
+-3.4,
+-0.4
+]
+],
+"doors": [
+[
+0.2,
+1.3
+]
+],
+"tris": {
+"L0": 5595,
+"L2": 12,
+"S": 10,
+"L1": 1569
+},
+"box": [
+-4.0,
+-1.5,
+-13.0,
+4.0,
+11.83,
+0.8
+],
+"cut": false
+},
+"h11": {
+"w": 8.0,
+"d": 13.0,
+"h": 6.4,
+"floors": 2,
+"use": "house",
+"corner": false,
+"streets": [
+"local",
+"collector"
+],
+"weight": 0.8,
+"tintA": [
+"#efe9da",
+"#c9d3cf",
+"#e2c795",
+"#8fa7a5",
+"#e4dcc9",
+"#d9d3c5"
+],
+"tintB": [
+"#1f2324",
+"#7b3b2b",
+"#e9e6de"
+],
+"tintC": [
+"#ffffff",
+"#2f3335",
+"#b54b32"
+],
+"note": "flat-roofed modern house of about 1960: white frame round a window band, stone wall, thin steel columns",
+"garage": [
+[
+-3.7,
+-0.7
+]
+],
+"doors": [
+[
+-0.05,
+1.15
+]
+],
+"tris": {
+"L0": 3888,
+"L2": 12,
+"S": 10,
+"L1": 708
+},
+"box": [
+-4.0,
+-1.5,
+-13.0,
+4.0,
+8.2,
+0.9
+],
+"cut": true
+},
+"h12": {
+"w": 8.0,
+"d": 14.0,
+"h": 14.6,
+"floors": 5,
+"use": "shop",
+"corner": false,
+"streets": [
+"collector",
+"avenue",
+"local"
+],
+"weight": 0.7,
+"tintA": [
+"#e9e2d0",
+"#d9b98a",
+"#c3cfd2",
+"#e4d38c",
+"#e4dcc9",
+"#d9d3c5"
+],
+"tintB": [
+"#dcdcd8",
+"#2b2c2e"
+],
+"tintC": [
+"#b5532f",
+"#6e2f2a",
+"#5b6d75",
+"#93562f"
+],
+"note": "rented rooms: glazed shop, four equal floors, brick pilasters between plastered fields",
+"trades": [
+1,
+2,
+4,
+9,
+10,
+14,
+15
+],
+"shops": [
+[
+-3.4,
+1.2
+]
+],
+"doors": [
+[
+2.3,
+3.4
+]
+],
+"tris": {
+"L0": 9831,
+"L2": 28,
+"S": 38,
+"L1": 2353
+},
+"box": [
+-4.0,
+-1.5,
+-14.0,
+4.0,
+15.75,
+1.2
+],
+"cut": true
+},
+"h13": {
+"w": 9.0,
+"d": 13.0,
+"h": 9.9,
+"floors": 3,
+"use": "shop",
+"corner": false,
+"streets": [
+"local",
+"collector"
+],
+"weight": 1.0,
+"tintA": [
+"#b9b5a8",
+"#c8b98e"
+],
+"tintB": [
+"#2f4b6e",
+"#6e2a22",
+"#3a5a44",
+"#4a4c4e"
+],
+"tintC": [
+"#2f4b6e",
+"#c23b2c",
+"#e0a526"
+],
+"note": "unfinished house: workshop below, hollow brick between a grey concrete frame, sheet roof with stones",
+"trades": [
+3,
+12,
+11,
+0,
+7
+],
+"shops": [
+[
+-3.7,
+0.5
+]
+],
+"doors": [
+[
+1.1,
+2.0
+]
+],
+"tris": {
+"L0": 6561,
+"L2": 12,
+"S": 18,
+"L1": 1010
+},
+"box": [
+-4.5,
+-1.5,
+-13.15,
+4.5,
+9.08,
+1.25
+],
+"cut": false
+},
+"h14": {
+"w": 9.0,
+"d": 14.0,
+"h": 8.6,
+"floors": 2,
+"use": "house",
+"corner": false,
+"streets": [
+"local",
+"collector"
+],
+"weight": 0.6,
+"tintA": [
+"#f1ebdc",
+"#e3cf9d",
+"#c9d6c2"
+],
+"tintB": [
+"#3a2a20",
+"#20352b",
+"#ece8dc"
+],
+"tintC": [
+"#8e4a34",
+"#f3efe4",
+"#6b7a6c"
+],
+"note": "chalet of the 1940s-50s: steep gable of clay tiles, low garden wall, brick arch over the entrance, chimney",
+"solid": [
+[
+-4.5,
+4.5,
+-14,
+-3
+]
+],
+"garage": [
+[
+1.7,
+4.2
+]
+],
+"doors": [
+[
+-0.22,
+0.92
+]
+],
+"tris": {
+"L0": 8431,
+"L2": 36,
+"S": 114,
+"L1": 1094
+},
+"box": [
+-4.61,
+-1.5,
+-14.1,
+4.54,
+8.15,
+0.15
+],
+"cut": true
+},
+"h15": {
+"w": 10.0,
+"d": 13.0,
+"h": 9.9,
+"floors": 3,
+"use": "shop",
+"corner": false,
+"streets": [
+"collector",
+"avenue",
+"local"
+],
+"weight": 0.8,
+"tintA": [
+"#dfa95a",
+"#e8e0ca",
+"#87a9b8",
+"#c9795a",
+"#a8b98a",
+"#e4dcc9",
+"#d9d3c5"
+],
+"tintB": [
+"#23302b",
+"#1d1d1f",
+"#5b2a22",
+"#e8e6df",
+"#2c4560",
+"#6b6f70"
+],
+"tintC": [
+"#f2ede0",
+"#8c3a2c",
+"#3f5f7a"
+],
+"note": "three shops under a sheet canopy, continuous iron balcony over the whole width",
+"trades": [
+0,
+1,
+3,
+4,
+6,
+7,
+8,
+9,
+12
+],
+"shops": [
+[
+-4.7,
+-2.4
+],
+[
+-2.05,
+0.45
+],
+[
+2.2,
+4.7
+]
+],
+"doors": [
+[
+0.88,
+1.83
+]
+],
+"tris": {
+"L0": 9750,
+"L2": 26,
+"S": 38,
+"L1": 1701
+},
+"box": [
+-5.0,
+-1.5,
+-13.0,
+5.0,
+10.83,
+0.97
+],
+"cut": true
+},
+"h16": {
+"w": 10.0,
+"d": 14.0,
+"h": 8.4,
+"floors": 2,
+"use": "shop",
+"corner": false,
+"streets": [
+"local",
+"collector",
+"avenue"
+],
+"weight": 0.5,
+"tintA": [
+"#d9d6cc",
+"#b8c4c8",
+"#e0c98a",
+"#9fae9a",
+"#e4dcc9",
+"#d9d3c5"
+],
+"tintB": [
+"#2f4f73",
+"#7c2b24",
+"#44504a",
+"#8f9496"
+],
+"tintC": [
+"#2f4f73",
+"#7c2b24",
+"#c98f2e"
+],
+"note": "store-house: big folding gate, painted band, office windows, barrel roof of sheet behind the stepped front",
+"trades": [
+3,
+12,
+11,
+15
+],
+"garage": [
+[
+-4.2,
+0.4
+]
+],
+"doors": [
+[
+1.25,
+2.25
+]
+],
+"tris": {
+"L0": 3879,
+"L2": 12,
+"S": 26,
+"L1": 732
+},
+"box": [
+-5.0,
+-1.5,
+-14.0,
+5.0,
+8.41,
+0.53
+],
+"cut": true
+},
+"h17": {
+"w": 6.0,
+"d": 11.0,
+"h": 6.6,
+"floors": 2,
+"use": "house",
+"corner": false,
+"streets": [
+"local",
+"collector"
+],
+"weight": 1.2,
+"tintA": [
+"#efe8d5",
+"#c5583f",
+"#6fa39b",
+"#e2b64e",
+"#7f9fc4",
+"#b6c79a",
+"#e4dcc9",
+"#d9d3c5"
+],
+"tintB": [
+"#2f6a5e",
+"#7a2f25",
+"#2b2b2b",
+"#e9e6dd",
+"#39597d"
+],
+"tintC": [
+"#4a5a62",
+"#8c3b2c",
+"#d9d2bf",
+"#2f5f57"
+],
+"note": "small house of a self-built quarter: brick painted over in strong colour, steel windows, corrugated roof with stones",
+"doors": [
+[
+-0.09,
+0.79
+]
+],
+"tris": {
+"L0": 5098,
+"L2": 12,
+"S": 26,
+"L1": 885
+},
+"box": [
+-3.0,
+-1.5,
+-11.1,
+3.0,
+5.93,
+0.65
+],
+"cut": true
+},
+"h18": {
+"w": 7.0,
+"d": 13.0,
+"h": 11.9,
+"floors": 4,
+"use": "house",
+"corner": false,
+"streets": [
+"local",
+"collector",
+"avenue"
+],
+"weight": 0.8,
+"tintA": [
+"#e6e3da",
+"#c9c5bb",
+"#8f9290",
+"#d8cdb6",
+"#e4dcc9",
+"#d9d3c5"
+],
+"tintB": [
+"#2b2d2f",
+"#4a4e50",
+"#77604a"
+],
+"tintC": [
+"#5b5f60",
+"#3a3d3f",
+"#a08a68"
+],
+"note": "rebuilt in the last years: grey and white plaster fields, brick field, set-in balconies with glass, slatted garage",
+"garage": [
+[
+-3.15,
+0.45
+]
+],
+"doors": [
+[
+1.3,
+2.6
+]
+],
+"tris": {
+"L0": 4692,
+"L2": 28,
+"S": 38,
+"L1": 1099
+},
+"box": [
+-3.5,
+-1.5,
+-13.0,
+3.5,
+12.89,
+0.66
+],
+"cut": true
+},
+"h19": {
+"w": 8.0,
+"d": 13.0,
+"h": 9.3,
+"floors": 3,
+"use": "house",
+"corner": false,
+"streets": [
+"local",
+"collector"
+],
+"weight": 0.9,
+"tintA": [
+"#d8c39a",
+"#b7c7b5",
+"#efe8d8",
+"#c98f6b",
+"#e4dcc9",
+"#d9d3c5"
+],
+"tintB": [
+"#e9e6de",
+"#2c2f31",
+"#5f3324"
+],
+"tintC": [
+"#efeadc",
+"#a94f36",
+"#d9c48c"
+],
+"note": "brick house with a set-back stair tower of pierced blocks between two different halves",
+"garage": [
+[
+-3.35,
+-0.65
+]
+],
+"tris": {
+"L0": 9207,
+"L2": 28,
+"S": 38,
+"L1": 1402
+},
+"box": [
+-4.0,
+-1.5,
+-13.0,
+4.0,
+10.34,
+0.95
+],
+"cut": true
+},
+"h20": {
+"w": 9.0,
+"d": 13.0,
+"h": 12.8,
+"floors": 4,
+"use": "house",
+"corner": false,
+"streets": [
+"local",
+"collector",
+"avenue"
+],
+"weight": 0.6,
+"tintA": [
+"#e9d3b4",
+"#d9a89a",
+"#efe6cf",
+"#b9cbbf",
+"#e4dcc9",
+"#d9d3c5"
+],
+"tintB": [
+"#1e1f21",
+"#8a6a3a",
+"#f0eee6"
+],
+"tintC": [
+"#f4f0e6",
+"#d9cbb0",
+"#a9b0ae",
+"#e6d6bd"
+],
+"note": "proud house of the 1990s: rounded slabs, dark mirror glass, balustrades, double columns at the entrance",
+"garage": [
+[
+-4.1,
+-0.7
+]
+],
+"doors": [
+[
+0.15,
+1.85
+]
+],
+"tris": {
+"L0": 13739,
+"L2": 28,
+"S": 82,
+"L1": 2008
+},
+"box": [
+-4.52,
+-1.5,
+-13.0,
+4.52,
+14.08,
+0.96
+],
+"cut": true
+},
+"h21": {
+"w": 6.0,
+"d": 11.0,
+"h": 4.3,
+"floors": 1,
+"use": "shop",
+"corner": false,
+"streets": [
+"local",
+"collector"
+],
+"weight": 0.5,
+"tintA": [
+"#d3643f",
+"#5aa08f",
+"#e4c15a",
+"#7f9ec9",
+"#e9e1cd",
+"#e4dcc9",
+"#d9d3c5"
+],
+"tintB": [
+"#23302b",
+"#1d1d1f",
+"#5b2a22",
+"#e8e6df",
+"#2c4560",
+"#6b6f70"
+],
+"tintC": [
+"#efe9d9",
+"#35586f",
+"#7a2e25"
+],
+"note": "one-storey shop in a self-built quarter: painted block wall, serving window with grille, sheet roof with stones, room for more floors",
+"trades": [
+0,
+5,
+7,
+8,
+11,
+13
+],
+"doors": [
+[
+1.05,
+2.05
+]
+],
+"tris": {
+"L0": 3159,
+"L2": 12,
+"S": 26,
+"L1": 404
+},
+"box": [
+-3.0,
+-1.5,
+-11.1,
+3.0,
+4.5,
+0.6
+],
+"cut": true
+},
+"h22": {
+"w": 7.0,
+"d": 12.0,
+"h": 8.1,
+"floors": 2,
+"use": "shop",
+"corner": false,
+"streets": [
+"collector",
+"avenue",
+"local"
+],
+"weight": 0.8,
+"tintA": [
+"#ffffff",
+"#efe9da",
+"#d9dfe0"
+],
+"tintB": [
+"#2f5f8a",
+"#2e7a4e",
+"#b4372b",
+"#3b3d3f"
+],
+"tintC": [
+"#2f5f8a",
+"#2e7a4e",
+"#b4372b",
+"#d99a2a"
+],
+"note": "refitted shop house: glazed front to the ground, coloured sheet cladding with a big sign, flat upper floor",
+"trades": [
+2,
+9,
+10,
+14,
+15,
+1,
+5
+],
+"shops": [
+[
+-3.25,
+1.75
+]
+],
+"doors": [
+[
+2.3,
+3.2
+]
+],
+"tris": {
+"L0": 2509,
+"L2": 12,
+"S": 10,
+"L1": 594
+},
+"box": [
+-3.5,
+-1.5,
+-12.0,
+3.5,
+8.0,
+0.76
+],
+"cut": false
+},
+"h23": {
+"w": 9.0,
+"d": 13.0,
+"h": 5.0,
+"floors": 1,
+"use": "house",
+"corner": false,
+"streets": [
+"local",
+"collector"
+],
+"weight": 0.8,
+"tintA": [
+"#ece2b4",
+"#d9e0d2",
+"#e9d0b0",
+"#c4d3dc",
+"#e4dcc9",
+"#d9d3c5"
+],
+"tintB": [
+"#b9bab5",
+"#2b2d2c",
+"#5a3226",
+"#dfe0db"
+],
+"tintC": [
+"#5a4a40",
+"#7d7a3a",
+"#3f5560",
+"#84402f"
+],
+"note": "after photo B01: one tall storey with a high blank parapet, garage and barred windows, dark foot, painted frieze",
+"garage": [
+[
+-4.35,
+-1.75
+]
+],
+"doors": [
+[
+0.47,
+1.42
+]
+],
+"tris": {
+"L0": 3494,
+"L2": 12,
+"S": 26,
+"L1": 725
+},
+"box": [
+-4.5,
+-1.5,
+-13.0,
+4.5,
+5.55,
+0.47
+],
+"cut": false
+}
+}

@@ -41,6 +41,25 @@ Author: Nobiax / yughues, edits by CryHam
 Licence: CC0
 Source: https://github.com/stuntrally/tracks3 (credits list _terrain.txt)
 
+THE CITY (public/assets/city)
+
+Houses, flats, streets, signs, street furniture and traffic are drawn and modelled by our own code. The city, its streets, shops, companies, house numbers, number plates and people are invented; no photograph of a real street is in it.
+
+City, materials: all 24 surfaces, rooms and signs are made by our own code (art/city). Lettering of the signs: fonts from the @fontsource packages 5.3.1 on npm (https://www.npmjs.com/org/fontsource), drawn into the picture, no font file is shipped.
+SIL Open Font License 1.1: Alfa Slab One, Anton, Archivo Black, Bangers, Bebas Neue, Fjalla One, Kaushan Script, Lobster, Montserrat, Oswald, Pacifico, Righteous, Roboto Condensed, Russo One. Apache License 2.0: Luckiest Guy, Permanent Marker, Satisfy, Yellowtail.
+
+things_atlas.webp: drawn by our own code (art/city), no photographs, no downloaded pictures. All names, posters and menus are invented.
+Letters are drawn as pictures with fonts of the system (no font file is shipped): Liberation Sans Bold (SIL Open Font License 1.1), DejaVu Sans Bold (Bitstream Vera licence, free), FreeSans Bold (GPL 3 with font exception).
+things.glb: modelled by our own code.
+
+traffic.glb: the six old cars are light versions of the models of this project (own work); hatchback, buseta, van, motorbike, rider and bicycle modelled by our own code. No downloaded models or pictures.
+traffic.json holds one drawn picture with letters: routes, numbers and plates are invented. Letters drawn as a picture with the font Inter (Rasmus Andersson, SIL Open Font License 1.1, https://github.com/rsms/inter); no font file is shipped.
+
+The people of the city
+Bodies, faces, clothes, shoes, hair, eyebrows and skin pictures: MakeHuman 1.1 (package makehuman-data), base mesh, targets, clothes and textures by the MakeHuman team, released under CC0 1.0 (section C of the licence of MakeHuman), https://github.com/makehumancommunity/makehuman
+Used: base mesh and shape targets; garments male_casualsuit02, 03 and 05, male_elegantsuit01, female_elegantsuit01, fedora01; shoes01, shoes03; hair short01-04, bob01-02, ponytail01, braid01, long01, afro01; eyebrows; skins young/old light and young dark (as source of the drawn skin).
+Figures, proportions, colours, cloth pictures, patterns, bags, umbrella, broom, phone, movements: made for Trocha by own code. All people are invented.
+
 THE DRIVER (public/assets/cars/driver.glb)
 
 An invented person who is meant to resemble nobody. Body, clothes, seated pose, hair, folds, textures and shading are put together by the scripts in art/driver; the parts they start from belong to MakeHuman. Copies of all files used lie in art/driver/data.
