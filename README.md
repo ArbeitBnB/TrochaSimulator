@@ -2,7 +2,7 @@
 
 ## ▶ [Jugar / Play](https://arbeitbnb.github.io/TrochaSimulator/)
 
-![A red Nissan Altima on a mountain road](preview.jpg)
+![A cream Renault 4 on a mountain road](preview.jpg)
 
 Un simulador de manejo que corre en el navegador: sin instalar nada y sin cuenta. Escoge un Chevette, un Lada Niva, un Renault 4, un Renault 6, un Nissan Altima 2022 o un Buick Enclave 2023, y maneja por una carretera de montaña andina o por una trocha de tierra roja en la selva. Las carreteras no se acaban.
 
