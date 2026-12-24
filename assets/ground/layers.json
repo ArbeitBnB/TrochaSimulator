@@ -15,13 +15,13 @@
   "name": "laterite",
   "size": 2.0,
   "avg": [
-   0.265,
-   0.122,
-   0.064
+   0.25,
+   0.134,
+   0.081
   ],
-  "amp": 0.026,
-  "rough": 0.898,
-  "notes": "Packed red-orange earth with embedded pebbles and fine cracks. Wet it by darkening to about 0.45x and lowering roughness."
+  "amp": 0.0402,
+  "rough": 0.921,
+  "notes": "Dry red-brown earth with loose stones of 1 to 8 cm and crumbs. Wet it by darkening to about 0.45x and lowering roughness."
  },
  {
   "name": "gravel",
@@ -87,13 +87,13 @@
   "name": "clay",
   "size": 2.4,
   "avg": [
-   0.211,
-   0.1339,
-   0.0731
+   0.206,
+   0.136,
+   0.08
   ],
-  "amp": 0.0998,
-  "rough": 0.896,
-  "notes": "Exposed cut bank. The rills run along image Y (v), so map v down the slope."
+  "amp": 0.224,
+  "rough": 0.923,
+  "notes": "Fresh cut bank of stony earth: clods, stones, ledges, hair roots. No direction except the roots, which hang along image Y (v), so map v down the slope."
  },
  {
   "name": "rock",

@@ -37,70 +37,116 @@
  },
  "encenillo": {
   "kind": "tree",
-  "notes": "Cloud-forest remnants in gullies and on steep slopes. a, b inside the forest; c, d keep branches to the ground: use them along every forest edge.",
+  "notes": "Cloud-forest remnants in gullies and on steep slopes. a, b on forks; c, d keep leaves to the ground: edges of woods, gullies and hedges; e small, on open ground.",
   "variants": {
    "a": {
-    "height": 9.51,
-    "radius": 4.11,
-    "trunk": 0.19,
+    "height": 6.72,
+    "radius": 4.14,
+    "trunk": 0.24,
     "imp": {
-     "w": 10.669,
-     "h": 9.85,
+     "w": 10.364,
+     "h": 6.984,
      "views": 8,
      "cols": 4,
-     "elev": -4.0
+     "elev": -4.0,
+     "tone": [
+      0.611,
+      0.663,
+      0.49
+     ],
+     "sun": 2.355
     },
     "tris": [
-     10702,
-     3310
+     9404,
+     3136
     ]
    },
    "b": {
-    "height": 12.9,
-    "radius": 4.53,
-    "trunk": 0.21,
+    "height": 8.61,
+    "radius": 3.74,
+    "trunk": 0.2,
     "imp": {
-     "w": 11.368,
-     "h": 13.433,
+     "w": 9.266,
+     "h": 8.97,
      "views": 8,
      "cols": 4,
-     "elev": -4.0
+     "elev": -4.0,
+     "tone": [
+      0.664,
+      0.729,
+      0.544
+     ],
+     "sun": 2.322
     },
     "tris": [
-     10342,
-     3154
+     8522,
+     2802
     ]
    },
    "c": {
-    "height": 8.14,
-    "radius": 2.9,
-    "trunk": 0.09,
+    "height": 5.95,
+    "radius": 3.14,
+    "trunk": 0.14,
     "imp": {
-     "w": 8.102,
-     "h": 8.394,
+     "w": 7.581,
+     "h": 6.242,
      "views": 8,
      "cols": 4,
-     "elev": -4.0
+     "elev": -4.0,
+     "tone": [
+      0.658,
+      0.735,
+      0.497
+     ],
+     "sun": 2.159
     },
     "tris": [
-     10496,
-     3436
+     6748,
+     2604
     ]
    },
    "d": {
-    "height": 11.05,
-    "radius": 3.53,
-    "trunk": 0.18,
+    "height": 4.65,
+    "radius": 3.09,
+    "trunk": 0.11,
     "imp": {
-     "w": 9.943,
-     "h": 11.388,
+     "w": 7.924,
+     "h": 4.919,
      "views": 8,
      "cols": 4,
-     "elev": -4.0
+     "elev": -4.0,
+     "tone": [
+      0.672,
+      0.76,
+      0.497
+     ],
+     "sun": 2.138
     },
     "tris": [
-     11306,
-     3468
+     6828,
+     2724
+    ]
+   },
+   "e": {
+    "height": 3.44,
+    "radius": 3.64,
+    "trunk": 0.11,
+    "imp": {
+     "w": 8.779,
+     "h": 3.754,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0,
+     "tone": [
+      0.676,
+      0.73,
+      0.537
+     ],
+     "sun": 2.151
+    },
+    "tris": [
+     5686,
+     2498
     ]
    }
   }
@@ -110,51 +156,113 @@
   "notes": "Alder along streams, wet hollows, hedgerows and road banks; loose groups.",
   "variants": {
    "a": {
-    "height": 10.39,
-    "radius": 2.49,
-    "trunk": 0.14,
+    "height": 11.76,
+    "radius": 2.56,
+    "trunk": 0.15,
     "imp": {
-     "w": 7.131,
-     "h": 10.709,
+     "w": 6.609,
+     "h": 12.115,
      "views": 8,
      "cols": 4,
-     "elev": -4.0
+     "elev": -4.0,
+     "tone": [
+      0.851,
+      0.895,
+      0.642
+     ],
+     "sun": 2.348
     },
     "tris": [
-     6452,
-     3068
+     5492,
+     2596
     ]
    },
    "b": {
-    "height": 12.69,
-    "radius": 3.14,
-    "trunk": 0.17,
+    "height": 13.5,
+    "radius": 3.17,
+    "trunk": 0.18,
     "imp": {
-     "w": 8.526,
-     "h": 13.056,
+     "w": 8.619,
+     "h": 13.978,
      "views": 8,
      "cols": 4,
-     "elev": -4.0
+     "elev": -4.0,
+     "tone": [
+      0.8,
+      0.829,
+      0.647
+     ],
+     "sun": 2.476
     },
     "tris": [
-     7482,
-     3400
+     6212,
+     2748
     ]
    },
    "c": {
-    "height": 8.98,
-    "radius": 2.72,
-    "trunk": 0.12,
+    "height": 9.21,
+    "radius": 3.51,
+    "trunk": 0.14,
     "imp": {
-     "w": 7.011,
-     "h": 9.365,
+     "w": 8.915,
+     "h": 9.551,
      "views": 8,
      "cols": 4,
-     "elev": -4.0
+     "elev": -4.0,
+     "tone": [
+      0.871,
+      0.911,
+      0.652
+     ],
+     "sun": 2.279
     },
     "tris": [
-     5334,
-     2690
+     5664,
+     2682
+    ]
+   },
+   "d": {
+    "height": 6.11,
+    "radius": 2.9,
+    "trunk": 0.1,
+    "imp": {
+     "w": 7.486,
+     "h": 6.437,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0,
+     "tone": [
+      1.021,
+      1.081,
+      0.732
+     ],
+     "sun": 2.021
+    },
+    "tris": [
+     5632,
+     2640
+    ]
+   },
+   "e": {
+    "height": 8.76,
+    "radius": 3.23,
+    "trunk": 0.15,
+    "imp": {
+     "w": 8.223,
+     "h": 9.09,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0,
+     "tone": [
+      0.892,
+      0.925,
+      0.667
+     ],
+     "sun": 2.212
+    },
+    "tris": [
+     5762,
+     2706
     ]
    }
   }
@@ -164,99 +272,179 @@
   "notes": "Rows along the road (2-3 m apart, slightly irregular), windbreaks and small plantations.",
   "variants": {
    "a": {
-    "height": 23.95,
-    "radius": 3.52,
-    "trunk": 0.29,
+    "height": 27.21,
+    "radius": 4.77,
+    "trunk": 0.3,
     "imp": {
-     "w": 9.6,
-     "h": 24.691,
+     "w": 12.513,
+     "h": 27.979,
      "views": 8,
      "cols": 4,
-     "elev": -4.0
+     "elev": -4.0,
+     "tone": [
+      0.577,
+      0.593,
+      0.526
+     ],
+     "sun": 2.847
     },
     "tris": [
-     8294,
-     3270
+     8406,
+     3092
     ]
    },
    "b": {
-    "height": 20.28,
-    "radius": 2.65,
-    "trunk": 0.2,
+    "height": 17.71,
+    "radius": 5.22,
+    "trunk": 0.27,
     "imp": {
-     "w": 7.065,
-     "h": 20.874,
+     "w": 13.454,
+     "h": 18.412,
      "views": 8,
      "cols": 4,
-     "elev": -4.0
+     "elev": -4.0,
+     "tone": [
+      0.663,
+      0.678,
+      0.599
+     ],
+     "sun": 2.49
     },
     "tris": [
-     7524,
-     3070
+     8110,
+     2994
     ]
    },
    "c": {
-    "height": 12.91,
-    "radius": 2.07,
-    "trunk": 0.1,
+    "height": 21.15,
+    "radius": 6.77,
+    "trunk": 0.23,
     "imp": {
-     "w": 5.688,
-     "h": 13.299,
+     "w": 16.471,
+     "h": 21.942,
      "views": 8,
      "cols": 4,
-     "elev": -4.0
+     "elev": -4.0,
+     "tone": [
+      0.668,
+      0.687,
+      0.586
+     ],
+     "sun": 2.654
     },
     "tris": [
-     5308,
-     2324
+     7688,
+     2950
     ]
    },
    "d": {
-    "height": 16.53,
-    "radius": 4.37,
-    "trunk": 0.11,
+    "height": 18.87,
+    "radius": 7.97,
+    "trunk": 0.44,
     "imp": {
-     "w": 11.204,
-     "h": 17.188,
+     "w": 18.397,
+     "h": 19.369,
      "views": 8,
      "cols": 4,
-     "elev": -4.0
+     "elev": -4.0,
+     "tone": [
+      0.635,
+      0.654,
+      0.571
+     ],
+     "sun": 2.558
     },
     "tris": [
-     7488,
-     3178
+     7670,
+     3130
     ]
    },
    "e": {
-    "height": 22.71,
-    "radius": 2.86,
-    "trunk": 0.18,
+    "height": 16.48,
+    "radius": 5.46,
+    "trunk": 0.31,
     "imp": {
-     "w": 8.361,
-     "h": 23.38,
+     "w": 13.302,
+     "h": 17.071,
      "views": 8,
      "cols": 4,
-     "elev": -4.0
+     "elev": -4.0,
+     "tone": [
+      0.656,
+      0.684,
+      0.57
+     ],
+     "sun": 2.661
     },
     "tris": [
-     5780,
-     2304
+     6966,
+     2912
     ]
    },
    "f": {
-    "height": 18.68,
-    "radius": 4.69,
-    "trunk": 0.27,
+    "height": 12.2,
+    "radius": 2.28,
+    "trunk": 0.1,
     "imp": {
-     "w": 12.279,
-     "h": 19.326,
+     "w": 5.901,
+     "h": 12.595,
      "views": 8,
      "cols": 4,
-     "elev": -4.0
+     "elev": -4.0,
+     "tone": [
+      0.741,
+      0.796,
+      0.59
+     ],
+     "sun": 2.395
     },
     "tris": [
-     8556,
-     3574
+     5606,
+     2558
+    ]
+   },
+   "g": {
+    "height": 19.06,
+    "radius": 3.26,
+    "trunk": 0.17,
+    "imp": {
+     "w": 8.38,
+     "h": 19.644,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0,
+     "tone": [
+      0.72,
+      0.752,
+      0.618
+     ],
+     "sun": 2.35
+    },
+    "tris": [
+     7078,
+     2648
+    ]
+   },
+   "h": {
+    "height": 8.54,
+    "radius": 3.06,
+    "trunk": 0.12,
+    "imp": {
+     "w": 8.022,
+     "h": 8.883,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0,
+     "tone": [
+      0.813,
+      0.857,
+      0.648
+     ],
+     "sun": 2.231
+    },
+    "tris": [
+     7672,
+     2766
     ]
    }
   }

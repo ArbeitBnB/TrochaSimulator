@@ -41,6 +41,24 @@ Author: Nobiax / yughues, edits by CryHam
 Licence: CC0
 Source: https://github.com/stuntrally/tracks3 (credits list _terrain.txt)
 
+THE DRIVER (public/assets/cars/driver.glb)
+
+An invented person who is meant to resemble nobody. Body, clothes, seated pose, hair, folds, textures and shading are put together by the scripts in art/driver; the parts they start from belong to MakeHuman. Copies of all files used lie in art/driver/data.
+
+file: art/driver/data/repo/* (base mesh, shape targets for body and face, skeleton, weights)
+title: MakeHuman base mesh, targets and default rig
+author: Data Collection AB, Joel Palmius, Jonas Hauquier (the MakeHuman team); original targets by Manuel Bastioni and others named in the files
+licence: CC0 1.0
+source: https://github.com/makehumancommunity/makehuman (makehuman/data; LICENSE.md, section C)
+changes: shapes mixed into one new person, seated, arms made longer, hands closed round a steering wheel, reduced to the parts that can be seen, 32 bones
+
+file: art/driver/data/package/* (skins old_lightskinned_male_diffuse, old_lightskinned_male_diffuse2, old_darkskinned_male_diffuse; clothes male_casualsuit01, shoes01; eyebrows eyebrow012)
+title: MakeHuman 1.1 data package
+author: Data Collection AB, Joel Palmius, Jonas Hauquier (the MakeHuman team)
+licence: CC0 1.0, by the makers' release of all MakeHuman assets (LICENSE.md, section C, in the repository above; the files of this older package still show the header of 2016)
+source: https://github.com/makehumancommunity/makehuman; package makehuman-data 1.1 of Debian and Ubuntu
+changes: skins mixed, recoloured and laid out anew with painted beard, lips, eyelids and hair; shirt draped again by a cloth simulation, sleeves shortened and rolled up, new check pattern and relief; jeans recoloured
+
 Ground job: public/assets/ground/*, public/assets/veg/{pasture,tallgrass,straw,herbs,fern,litterbits,deadwood,pine}*, public/assets/props/rocks.*
 All geometry, height maps and the final texture sheets were made for this project by script (art/ground/*). Photographic sources:
 
@@ -123,6 +141,13 @@ author: Poly Haven; package by Daniel Greenheck
 licence: CC0 1.0 (originals), MIT (package), art/src/licences/ez-tree
 source: https://polyhaven.com/a/bark_brown_02 , https://polyhaven.com/a/bark_willow_02 , https://github.com/dgreenheck/ez-tree
 changes: regraded, moss, lichen and bare wood added (deadwood)
+
+file: art/src/ground/ground_mud_d.jpg, ground_mud_n.jpg
+title: ground textures by Nobiax / yughues
+author: Nobiax / yughues, edits by CryHam
+licence: CC0 1.0
+source: https://github.com/stuntrally/tracks3 (credits list _terrain.txt)
+changes: brightness and height of stones and crumbs used in the pictures of the dirt road (laterite) and of cut banks (clay), with new colours
 
 Props job (public/assets/props/*.glb): photographic sources
 All geometry was modelled for this project by script (art/props/*.py). Every texture was painted by script in numpy; the

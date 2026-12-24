@@ -2,161 +2,242 @@
  "pasture": {
   "variants": {
    "a": {
-    "height": 0.164,
-    "radius": 0.206,
+    "height": 0.158,
+    "radius": 0.29,
     "trunk": 0,
     "imp": null,
     "tris": [
-     88
+     68
     ]
    },
    "b": {
-    "height": 0.25,
-    "radius": 0.218,
+    "height": 0.246,
+    "radius": 0.33,
     "trunk": 0,
     "imp": null,
     "tris": [
-     84
+     80
     ]
    },
    "c": {
-    "height": 0.109,
-    "radius": 0.235,
+    "height": 0.164,
+    "radius": 0.286,
     "trunk": 0,
     "imp": null,
     "tris": [
-     88
+     68
     ]
    },
    "d": {
-    "height": 0.192,
-    "radius": 0.228,
+    "height": 0.194,
+    "radius": 0.349,
     "trunk": 0,
     "imp": null,
     "tris": [
-     88
+     68
+    ]
+   },
+   "e": {
+    "height": 0.249,
+    "radius": 0.43,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     106
+    ]
+   },
+   "f": {
+    "height": 0.295,
+    "radius": 0.51,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     102
+    ]
+   },
+   "g": {
+    "height": 0.19,
+    "radius": 0.494,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     110
+    ]
+   },
+   "h": {
+    "height": 0.134,
+    "radius": 0.221,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     36
+    ]
+   },
+   "i": {
+    "height": 0.15,
+    "radius": 0.251,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     36
+    ]
+   },
+   "j": {
+    "height": 0.141,
+    "radius": 0.259,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     36
     ]
    }
   },
   "kind": "grass",
-  "notes": "Kikuyu tufts for pasture and verges. Scatter densely (6 to 12 per square metre) with random yaw and scale 0.7 to 1.3 in clumps on the pasture layer."
+  "notes": "Kikuyu, all from one picture. a to d grazed turf 10 to 15 cm high, e to g long grass nobody grazes (cuttings), h to j the seam of a road: 5 to 15 cm, leaning to glTF +Z. PATCH in flora.js says which ones a patch is made of (v)."
  },
  "tallgrass": {
   "variants": {
    "a": {
-    "height": 0.827,
-    "radius": 0.516,
+    "height": 0.866,
+    "radius": 0.46,
     "trunk": 0,
     "imp": null,
     "tris": [
-     132
+     112
     ]
    },
    "b": {
-    "height": 0.893,
-    "radius": 0.603,
+    "height": 0.935,
+    "radius": 0.813,
     "trunk": 0,
     "imp": null,
     "tris": [
-     138
+     102
     ]
    },
    "c": {
-    "height": 0.641,
-    "radius": 0.471,
+    "height": 0.38,
+    "radius": 0.628,
     "trunk": 0,
     "imp": null,
     "tris": [
-     132
+     108
     ]
    },
    "d": {
-    "height": 0.805,
-    "radius": 0.565,
+    "height": 0.702,
+    "radius": 0.518,
     "trunk": 0,
     "imp": null,
     "tris": [
-     138
+     108
     ]
    }
   },
   "kind": "grass",
-  "notes": "Seeding verge grass: ditch edges, fence lines, tropical pasture and the centre strip (scaled 0.4). Clump it."
+  "notes": "Verge grass nobody cuts, two kinds: a (upright, rat's tails) and c (low, lying over) have narrow blades; b (tall, open seed heads) and d (a low fountain) are guinea grass with blades 2 to 3 cm wide and a pale midrib. Ditch edges, fence lines, tropical verges."
  },
  "straw": {
   "variants": {
    "a": {
-    "height": 0.616,
-    "radius": 0.746,
+    "height": 0.62,
+    "radius": 0.615,
     "trunk": 0,
     "imp": null,
     "tris": [
-     246
+     210
     ]
    },
    "b": {
-    "height": 0.691,
-    "radius": 0.868,
+    "height": 0.77,
+    "radius": 0.739,
     "trunk": 0,
     "imp": null,
     "tris": [
-     246
+     204
     ]
    },
    "c": {
-    "height": 0.442,
-    "radius": 0.611,
+    "height": 0.449,
+    "radius": 0.58,
     "trunk": 0,
     "imp": null,
     "tris": [
-     246
+     210
     ]
    }
   },
   "kind": "grass",
-  "notes": "Paramo tussock (Calamagrostis): high moor above about 3150 m, in loose groups 0.4 to 1 m apart on the straw layer; a few on dry cut lips."
+  "notes": "Dry bunch grass (Calamagrostis on the moor above about 3150 m, faded pasture lower down), pale straw with a green heart, in loose groups 0.4 to 1 m apart."
  },
  "herbs": {
   "variants": {
    "a": {
-    "height": 0.135,
-    "radius": 0.217,
+    "height": 0.269,
+    "radius": 0.269,
     "trunk": 0,
     "imp": null,
     "tris": [
-     152
+     142
     ]
    },
    "b": {
-    "height": 0.222,
-    "radius": 0.238,
+    "height": 0.452,
+    "radius": 0.292,
     "trunk": 0,
     "imp": null,
     "tris": [
-     214
+     170
     ]
    },
    "c": {
-    "height": 0.25,
-    "radius": 0.337,
+    "height": 0.27,
+    "radius": 0.379,
     "trunk": 0,
     "imp": null,
     "tris": [
-     72
+     80
     ]
    },
    "d": {
-    "height": 0.154,
-    "radius": 0.314,
+    "height": 0.282,
+    "radius": 0.272,
     "trunk": 0,
     "imp": null,
     "tris": [
-     160
+     170
+    ]
+   },
+   "e": {
+    "height": 0.15,
+    "radius": 0.398,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     144
+    ]
+   },
+   "f": {
+    "height": 0.209,
+    "radius": 0.518,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     182
+    ]
+   },
+   "g": {
+    "height": 0.649,
+    "radius": 0.284,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     164
     ]
    }
   },
   "kind": "herb",
-  "notes": "a sorrel and clover with pink flowers, b broad-leaved plantain and dock rosettes, c divided-leaf weed, d mixture. Verges, ditch joints, disturbed soil, house yards."
+  "notes": "Weeds: a plantain and clover, b dock, young weeds and plantain, c beggar-ticks and sida (also the potatoes of the fields: must not change), d dandelion, young weeds and clover, e a low creeper with three-lobed leaves and yellow daisies, f a morning glory 0.9 m wide with heart-shaped leaves and lilac flowers, g an upright broad-leaved weed of 40 to 70 cm. Verges, ditch joints, disturbed soil, house yards."
  },
  "fern": {
   "variants": {
@@ -247,58 +328,98 @@
   "notes": "Flat scatter lying on the ground (no wind). a mixed, b oval tropical leaves, c lobed leaves and twigs, d twigs and pine needles. Align to the terrain normal, no shadow casting needed."
  },
  "pine": {
+  "kind": "tree",
+  "notes": "Pinus patula, plantation pine (stands of 2 to 50 ha, 2.5 to 3.5 m apart in wobbly rows, needle litter below). a young, closed to the ground, 9 m; b 16 m; c 20 m, loose; d old, two leaders, 22 m.",
   "variants": {
    "a": {
-    "height": 15.42,
-    "radius": 3.96,
-    "trunk": 0.213,
+    "height": 10.21,
+    "radius": 1.66,
+    "trunk": 0.085,
     "imp": {
-     "w": 8.696,
-     "h": 15.944,
+     "w": 5.04,
+     "h": 10.503,
      "views": 8,
      "cols": 4,
-     "elev": -4.0
+     "elev": -4.0,
+     "tone": [
+      0.841,
+      0.877,
+      0.754
+     ],
+     "sun": 1.301
     },
     "tris": [
-     8852,
-     2400
+     4578,
+     2358
     ]
    },
    "b": {
-    "height": 18.91,
-    "radius": 4.42,
-    "trunk": 0.201,
+    "height": 16.81,
+    "radius": 2.44,
+    "trunk": 0.14,
     "imp": {
-     "w": 10.056,
-     "h": 19.528,
+     "w": 7.791,
+     "h": 17.291,
      "views": 8,
      "cols": 4,
-     "elev": -4.0
+     "elev": -4.0,
+     "tone": [
+      0.79,
+      0.847,
+      0.714
+     ],
+     "sun": 1.465
     },
     "tris": [
-     10006,
-     2869
+     9750,
+     2850
     ]
    },
    "c": {
-    "height": 21.8,
-    "radius": 4.66,
-    "trunk": 0.193,
+    "height": 21.19,
+    "radius": 3.23,
+    "trunk": 0.175,
     "imp": {
-     "w": 11.003,
-     "h": 22.499,
+     "w": 8.493,
+     "h": 21.825,
      "views": 8,
      "cols": 4,
-     "elev": -4.0
+     "elev": -4.0,
+     "tone": [
+      0.742,
+      0.797,
+      0.699
+     ],
+     "sun": 1.638
     },
     "tris": [
-     11129,
-     3300
+     10314,
+     3214
+    ]
+   },
+   "d": {
+    "height": 24.07,
+    "radius": 4.51,
+    "trunk": 0.215,
+    "imp": {
+     "w": 11.948,
+     "h": 24.839,
+     "views": 8,
+     "cols": 4,
+     "elev": -4.0,
+     "tone": [
+      0.763,
+      0.803,
+      0.736
+     ],
+     "sun": 1.655
+    },
+    "tris": [
+     10694,
+     3222
     ]
    }
-  },
-  "kind": "tree",
-  "notes": "Pinus plantation tree (stands of 2 to 50 ha, 2.5 to 3.5 m apart in wobbly rows, needle litter below). a 15 m, b 19 m, c 22 m."
+  }
  },
  "deadwood": {
   "variants": {
