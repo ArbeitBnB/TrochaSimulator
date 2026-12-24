@@ -508,5 +508,81 @@
   },
   "kind": "grass",
   "notes": "Distant grass: strips 2.4 m wide of many bunches; Flora joins fifteen to a disc of 4.5 m and draws them where the single tufts end."
+ },
+ "grit": {
+  "variants": {
+   "a": {
+    "height": 0.027,
+    "radius": 0.422,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     236,
+     118
+    ]
+   },
+   "b": {
+    "height": 0.013,
+    "radius": 0.422,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     225,
+     71
+    ]
+   },
+   "c": {
+    "height": 0.034,
+    "radius": 0.394,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     346,
+     225
+    ]
+   },
+   "d": {
+    "height": 0.017,
+    "radius": 0.424,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     280,
+     172
+    ]
+   },
+   "e": {
+    "height": 0.017,
+    "radius": 0.42,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     273,
+     154
+    ]
+   },
+   "f": {
+    "height": 0.047,
+    "radius": 0.359,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     1004,
+     410
+    ]
+   },
+   "g": {
+    "height": 0.032,
+    "radius": 0.427,
+    "trunk": 0,
+    "imp": null,
+    "tris": [
+     468,
+     366
+    ]
+   }
+  },
+  "kind": "stone",
+  "notes": "Loose stones as real bodies, in circles of 0.85 m. a b gravel of a laterite road, c clods of red earth, d grey stones, e buff clods of the highland, f g river cobbles that wheels have pushed to the edge of a gravel road."
  }
 }
