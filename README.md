@@ -2,7 +2,7 @@
 
 ## ▶ [Jugar / Play](https://arbeitbnb.github.io/TrochaSimulator/)
 
-![A red Altima with nitro flames on a Colombian avenue at night](preview.jpg)
+![A car on a mountain road](preview.jpg)
 
 Un simulador de manejo que corre en el navegador: sin instalar nada y sin cuenta. Escoge un Chevette, un Lada Niva, un Renault 4, un Renault 6, un Nissan Altima 2022 o un Buick Enclave 2023, y maneja por una carretera de montaña andina, por una trocha de tierra roja en la selva o por las calles y carreras de una ciudad colombiana con tráfico y gente. Nada de eso se acaba, y todos los carros tienen nitro.
 

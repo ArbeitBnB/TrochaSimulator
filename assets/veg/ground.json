@@ -512,23 +512,23 @@
  "grit": {
   "variants": {
    "a": {
-    "height": 0.027,
-    "radius": 0.422,
+    "height": 0.035,
+    "radius": 0.408,
     "trunk": 0,
     "imp": null,
     "tris": [
-     236,
-     118
+     253,
+     195
     ]
    },
    "b": {
-    "height": 0.013,
-    "radius": 0.422,
+    "height": 0.018,
+    "radius": 0.428,
     "trunk": 0,
     "imp": null,
     "tris": [
-     225,
-     71
+     190,
+     151
     ]
    },
    "c": {
@@ -562,27 +562,27 @@
     ]
    },
    "f": {
-    "height": 0.047,
-    "radius": 0.359,
+    "height": 0.05,
+    "radius": 0.423,
     "trunk": 0,
     "imp": null,
     "tris": [
-     1004,
-     410
+     610,
+     387
     ]
    },
    "g": {
-    "height": 0.032,
+    "height": 0.028,
     "radius": 0.427,
     "trunk": 0,
     "imp": null,
     "tris": [
-     468,
-     366
+     376,
+     304
     ]
    }
   },
   "kind": "stone",
-  "notes": "Loose stones as real bodies, in circles of 0.85 m. a b gravel of a laterite road, c clods of red earth, d grey stones, e buff clods of the highland, f g river cobbles that wheels have pushed to the edge of a gravel road."
+  "notes": "Loose stones as real bodies, in circles of 0.85 m. a b flat broken stone of a lowland road, c clods of red earth, d grey stones, e buff clods of the highland, f g river cobbles that wheels have pushed to the edge of a gravel road."
  }
 }

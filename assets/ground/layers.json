@@ -36,16 +36,16 @@
   "notes": "Loose grey-brown road stone (2-6 cm) in grit."
  },
  {
-  "name": "mud",
-  "size": 1.8,
+  "name": "track",
+  "size": 2.7,
   "avg": [
-   0.081,
-   0.055,
-   0.035
+   0.1834,
+   0.1473,
+   0.1131
   ],
-  "amp": 0.025,
-  "rough": 0.556,
-  "notes": "Wet churned mud. Dents are already glossy (roughness about 0.15); fill them with the puddle plane where height < 0.35."
+  "amp": 0.016,
+  "rough": 0.908,
+  "notes": "Packed earth of the lowland road with grit and a few worn stones, dry. Wet it by darkening and lowering the roughness."
  },
  {
   "name": "pasture",
@@ -142,5 +142,17 @@
   "amp": 0.0872,
   "rough": 0.893,
   "notes": "Dark tilled earth with small clods and bits of straw."
+ },
+ {
+  "name": "stones",
+  "size": 2.7,
+  "avg": [
+   0.1204,
+   0.1017,
+   0.0827
+  ],
+  "amp": 0.05,
+  "rough": 0.887,
+  "notes": "Loose, flat, broken stone of 1 to 20 cm, grey to buff, on packed earth."
  }
 ]
