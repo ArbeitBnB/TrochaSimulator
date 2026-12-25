@@ -6,7 +6,7 @@
 
 Un simulador de manejo que corre en el navegador: sin instalar nada y sin cuenta. Escoge un Chevette, un Lada Niva, un Renault 4, un Renault 6, un Nissan Altima 2022 o un Buick Enclave 2023, y maneja por una carretera de montaña andina, por una trocha de tierra roja en la selva o por las calles y carreras de una ciudad colombiana con tráfico y gente. Nada de eso se acaba, y todos los carros tienen nitro.
 
-A driving simulator that runs in the browser: nothing to install and no account. Pick a car and drive a paved road through the Andean highland forest, a red earth road through the tropical forest, or the streets of a Colombian city with traffic and people. There is no end to any of them, and every car has nitro.
+A driving simulator that runs in the browser: nothing to install and no account. Pick a car and drive a paved road through the Andean highland forest, a red earth road through the tropical forest, or the potholed streets of a Colombian city with traffic and people. There is no end to any of them, and every car has nitro.
 
 **Teclas / Keys:** W A S D or arrow keys to drive, C to change the camera, P for the pause sheet with all keys. Gamepads and touch screens work too.
 
