@@ -59,6 +59,8 @@ The people of the city
 Bodies, faces, clothes, shoes, hair, eyebrows and skin pictures: MakeHuman 1.1 (package makehuman-data), base mesh, targets, clothes and textures by the MakeHuman team, released under CC0 1.0 (section C of the licence of MakeHuman), https://github.com/makehumancommunity/makehuman
 Used: base mesh and shape targets; garments male_casualsuit02, 03 and 05, male_elegantsuit01, female_elegantsuit01, fedora01; shoes01, shoes03; hair short01-04, bob01-02, ponytail01, braid01, long01, afro01; eyebrows; skins young/old light and young dark (as source of the drawn skin).
 Figures, proportions, colours, cloth pictures, patterns, bags, umbrella, broom, phone, movements: made for Trocha by own code. All people are invented.
+Country vehicles (stake lorry, chiva, jeep, racing cyclist): own geometry and own drawing, made with scripts for this game.
+Drivers, passengers, helper and cyclist: figures from the MakeHuman base mesh and clothes (CC0), posed and thinned for this game.
 
 THE DRIVER (public/assets/cars/driver.glb)
 
