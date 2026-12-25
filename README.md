@@ -4,12 +4,12 @@
 
 ![A car on a mountain road](preview.jpg)
 
-Un simulador de manejo que corre en el navegador: sin instalar nada y sin cuenta. Escoge un Chevette, un Lada Niva, un Renault 4, un Renault 6, un Nissan Altima 2022 o un Buick Enclave 2023, y maneja por una carretera de montaña andina, por una trocha de tierra roja en la selva o por las calles y carreras de una ciudad colombiana con tráfico y gente. En las carreteras te cruzas con buses, camiones, chivas, motos y ciclistas. Nada de eso se acaba, y todos los carros tienen nitro.
+Un simulador de manejo que corre en el navegador: sin instalar nada y sin cuenta; si quieres, también se instala como aplicación y corre sin internet. Escoge un Chevette, un Lada Niva, un Renault 4, un Renault 6, un Nissan Altima 2022 o un Buick Enclave 2023, y maneja por una carretera de montaña andina, por una trocha de tierra roja en la selva o por las calles y carreras de una ciudad colombiana con tráfico y gente. En las carreteras te cruzas con buses, camiones, chivas, motos y ciclistas. Tú decides cuánto tráfico hay y hasta dónde se ve, y los carros llevan un mapa que funciona. Nada de eso se acaba, y todos los carros tienen nitro.
 
-A driving simulator that runs in the browser: nothing to install and no account. Pick a car and drive a paved road through the Andean highland forest, a red earth road through the tropical forest, or the potholed streets of a Colombian city with traffic and people. On the country roads you meet buses, lorries, painted chivas, motorbikes and cyclists. There is no end to any of them, and every car has nitro.
+A driving simulator that runs in the browser: nothing to install and no account, though you can install it as an app and play without internet. Pick a car and drive a paved road through the Andean highland forest, a red earth road through the tropical forest, or the potholed streets of a Colombian city with traffic and people. On the country roads you meet buses, lorries, painted chivas, motorbikes and cyclists. You decide how much traffic there is and how far you can see, and the cars carry a map that works. There is no end to any of them, and every car has nitro.
 
 **Teclas / Keys:** W A S D or arrow keys to drive, C to change the camera, P for the pause sheet with all keys. Gamepads and touch screens work too.
 
-**Necesitas / You need:** a recent Chrome, Edge, Firefox or Safari with WebGL 2. The first start loads about 35 to 60 MB. If it runs slowly, choose a lower quality in the settings.
+**Necesitas / You need:** a recent Chrome, Edge, Firefox or Safari with WebGL 2. The first start loads about 35 to 60 MB. In Chrome and Edge the button "Install Trocha" makes it an app with its own window and icon that also runs without internet (about 165 MB). If it runs slowly, choose a lower picture quality or a shorter view distance in the settings.
 
 Made with [three.js](https://threejs.org). Sources and licences of everything used: [assets/credits.txt](assets/credits.txt). Car names are used only to say which real cars these models are drawn after; the game is not connected with their makers.
