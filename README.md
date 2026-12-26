@@ -1,4 +1,6 @@
-# Trocha: driving in Colombia
+<p align="center"><img src="logo.png" alt="Trocha Simulator" width="560"></p>
+
+**PUBLIC BETA 0.1** · Versión de prueba: los carros marcados "Unfinished" no están terminados y los que tienen candado aún no existen. / Vehicles marked "Unfinished" are not done yet, those behind a lock are still to be built.
 
 ## ▶ [Jugar / Play](https://arbeitbnb.github.io/TrochaSimulator/)
 
